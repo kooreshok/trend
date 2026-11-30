@@ -1,76 +1,69 @@
 {
-  "last_updated": "November 30, 2026, 03:54 UTC",
+  "last_updated": "November 30, 2026, 14:50 UTC",
   "categories": {
     "tech_news": [
       {
         "rank": 1,
+        "image": "https://image.cnbcfm.com/api/v1/image/108555406-1795104521082-gettyimages-2299273885-TFSPI_11102026-7269.jpeg?v=1795104544&w=1920&h=1080",
+        "title": "Netflix's gaming strategy is maturing. Will it pay off? - CNBC",
+        "description": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+        "source_link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html"
+      },
+      {
+        "rank": 2,
+        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/LG5IJPRPJ3VXKY2QTDG3SSQDJU_size-normalized.JPG&w=1440",
+        "title": "Inside the legendary studio working \u2018every day\u2019 on \u2018Elder Scrolls VI\u2019 - The Washington Post",
+        "description": "Bethesda is celebrating its 40th year in business \u2014 and hard at work on one of the most anticipated releases in video games.",
+        "source_link": "https://www.washingtonpost.com/entertainment/video-games/2026/11/29/bethesdas-40-year-journey-is-all-heading-toward-elder-scrolls-vi/"
+      },
+      {
+        "rank": 3,
+        "image": "https://gizmodo.com/app/uploads/2026/11/security-certificate-alert-1200x675.jpg",
+        "title": "Apple Devices May Stop Supporting Certain Sites on Mon. Nov. 30 - Gizmodo",
+        "description": "Due to the discovery of a security hole in eMudhra\u2019s soon-to-be defunct emSign TLS certificates, issues could present themselves after Apple ends its support.",
+        "source_link": "https://gizmodo.com/if-a-website-you-rely-on-suddenly-stops-working-on-monday-this-might-be-why-2000846431"
+      },
+      {
+        "rank": 4,
+        "image": "https://assets-prd.ignimgs.com/2026/11/28/switch-2-accessories-1795845312542.png?width=1280&format=jpg&auto=webp&quality=80",
+        "title": "These Unnecessary Nintendo Switch 2 Accessories Are Worth Buying Yourself Before Black Friday Deals End - IGN",
+        "description": "Warning: You may not need these items, but you'll probably end up wanting them.",
+        "source_link": "https://www.ign.com/articles/unnecessary-nintendo-switch-2-accessory-deals-black-friday-2026"
+      },
+      {
+        "rank": 5,
+        "image": "https://www.travelandleisure.com/thmb/hPwNX9mX9cFzchVy9dcQg2WaIO0=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/tal-flight-attendants-share-the-tk-things-people-arent-bringing-on-flights-anymore-tout-cfb892d3fdf14d8a862887aa22f38dc1.jpg",
+        "title": "Flight Attendants Say These 8 Travel Items Are Officially \u2018Out\u2019\u2014Here\u2019s What Passengers Are Using Instead - Travel + Leisure",
+        "description": "Flight attendants share the travel essentials they say passengers aren\u2019t bringing on flights anymore, and what travelers should start bringing instead. Read on for their full list, including over-ear headphones, comfortable shoes, portable chargers, and more,\u2026",
+        "source_link": "https://www.travelandleisure.com/travel-essentials-people-no-longer-take-on-planes-2026-flight-attendant-picks-12247360"
+      },
+      {
+        "rank": 6,
+        "image": "https://assets-prd.ignimgs.com/2026/11/29/zelda-walmart-tee-10-dollar-blogroll-1795923988977.png?width=1280&format=jpg&auto=webp&quality=80",
+        "title": "This New Zelda T-Shirt at Walmart Actually Slaps and It's Just $10 - IGN",
+        "description": "This budget tee is an easy win for all Zelda fans. One shirt to Hy(rule) them all.",
+        "source_link": "https://www.ign.com/articles/this-new-zelda-t-shirt-at-walmart-actually-slaps"
+      },
+      {
+        "rank": 7,
+        "image": "https://images.pushsquare.com/d52f1387c45d1/1280x720.jpg",
+        "title": "GTA 6 Fans Fear Drone Racing May Stand Between Them and the Game's Platinum Trophy - Push Square",
+        "description": "Drone on",
+        "source_link": "https://www.pushsquare.com/news/2026/11/gta-6-fans-fear-drone-racing-may-stand-between-them-and-the-games-platinum-trophy"
+      },
+      {
+        "rank": 8,
+        "image": "https://www.jalopnik.com/img/gallery/7-ford-mustangs-that-are-used-performance-bargains-right-now/l-intro-1795535216.jpg",
+        "title": "7 Ford Mustangs That Are Used Performance Bargains Right Now - Jalopnik",
+        "description": "Some Mustangs that are currently used performance bargains include the 1985 SVO Coupe, 1969 Mustang, 2005 Mustang GT, and 2015 Mustang EcoBoost.",
+        "source_link": "https://www.jalopnik.com/2326629/ford-mustangs-that-are-used-performance-bargains/"
+      },
+      {
+        "rank": 9,
         "image": "https://fdn.gsmarena.com/imgroot/news/26/10/apple-iphone-air-2-thinness/-952x498w6/gsmarena_000.jpg",
         "title": "The iPhone Air 2 won't bring the upgrades everyone is hoping for - GSMArena.com news - GSMArena.com",
         "description": "Still, it will bring some notable upgrades to the table. According to a tipster from South Korea, Apple isn't planning the big upgrades for the iPhone Air...",
         "source_link": "https://www.gsmarena.com/the_iphone_air_2_wont_bring_the_upgrades_everyone_is_hoping_for-news-75685.php"
-      },
-      {
-        "rank": 2,
-        "image": "https://images.macrumors.com/t/qCkqWerDxEEeSo9Ty-oRXirjVlg=/1600x/article-new/2026/10/iPhone-Duo-Display-Cracking.jpg",
-        "title": "Apple Now Aims to Repair Rather Than Replace iPhone Duos With Cracked Screens - MacRumors",
-        "description": "If your iPhone Duo experiences the inner display cracking issue, be aware that Apple may repair your device rather than replace it entirely at this...",
-        "source_link": "https://www.macrumors.com/2026/11/28/apple-now-repairs-iphone-duo-cracked-screen/"
-      },
-      {
-        "rank": 3,
-        "image": "https://cdn.newser.com/image/1726390-12-20261128161602.jpeg",
-        "title": "In the Future, You Might Star in Several TV Shows - Newser",
-        "description": "Google files for a patent to create AI shows based on individual users",
-        "source_link": "https://www.newser.com/story/400517/in-the-future-you-might-star-in-your-favorite-tv-shows.html"
-      },
-      {
-        "rank": 4,
-        "image": "https://www.bgr.com/img/gallery/5-workout-headphones-to-buy-instead-of-airpods/l-intro-1795549945.jpg",
-        "title": "5 Workout Headphones To Buy Instead Of AirPods - BGR",
-        "description": "AirPods are't for everyone. Good alternatives include audio headwear from Apple-owned Beats, as well as competitors Sony, and JLab.",
-        "source_link": "https://www.bgr.com/2327137/workout-headphones-should-buy-instead-airpods/"
-      },
-      {
-        "rank": 5,
-        "image": "https://insider-gaming.com/wp-content/uploads/2026/11/gta-6-mythic.jpg",
-        "title": "9 Days After Release, One Player Has 100% Completed GTA 6\u2019s Mythic Achievement - Insider Gaming",
-        "description": "Nine days after its release, one player has already achieved GTA 6's Mythic Achievement on Xbox, completing 100% of the game.",
-        "source_link": "https://insider-gaming.com/gta-6-mythic-achievement-unlocked/"
-      },
-      {
-        "rank": 6,
-        "image": "https://helios-i.mashable.com/imagery/articles/0745sEqbeFnlcBEUKDrN0LG/hero-image.fill.size_1200x675.v1795893521.png",
-        "title": "Unofficial 'GTA 6' PC port makes rapid progress - Mashable",
-        "description": "The modders claim the unofficial port can now run at 180 fps with ultrawide supports",
-        "source_link": "https://mashable.com/tech/unofficial-gta-6-pc-port-progress-update"
-      },
-      {
-        "rank": 7,
-        "image": "https://img.huffingtonpost.com/asset/6b0b2477160000253cba1ac0.jpg?cache=OS12yEGuCD&ops=500_281%2Cscalefit_1200_630",
-        "title": "Apple's Latest, Greatest Laptop Is The Lowest Price In History For Cyber Week - HuffPost",
-        "description": "\u201cIt is honestly the gold standard... dang this is the best computer I have ever had.\u201d",
-        "source_link": "https://www.huffpost.com/entry/apple-macbook-air-13-cyber-monday-sale-deal_l_6b0b168de4b084fa2e18538a"
-      },
-      {
-        "rank": 8,
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/woman-removing-television-from-box.jpg",
-        "title": "This TV is $2,500 off for Cyber Week, and it may be the best deal of the season - Fox News",
-        "description": "Best Buy's Black Friday TV deals cut $2,500 off the 100-inch Hisense UR8, with MiniLED picture tech and savings across all sizes through Nov. 30.",
-        "source_link": "https://www.foxnews.com/deals/hisense-tv-black-friday-cyber-monay-deal"
-      },
-      {
-        "rank": 9,
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&strip=all&crop=0%2C10.731298651824%2C100%2C78.537402696352&w=1200",
-        "title": "You can get a Pixel 11 Pro for what flagship phones used to cost - The Verge",
-        "description": "Black Friday is taking a bit of the sting out of phone price increases, and Google\u2019s latest Pixel phones are a great buy.",
-        "source_link": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale"
-      },
-      {
-        "rank": 10,
-        "image": "https://helios-i.mashable.com/imagery/articles/018SwY5yH8cIiD9JWdmXo76/hero-image.fill.size_1200x675.v1795535259.jpg",
-        "title": "Wordle today: The answer and hints for November 28, 2026 - Mashable",
-        "description": "Here are some tips and tricks to help you find the answer to \"Wordle\" #1988.",
-        "source_link": "https://mashable.com/entertainment/wordle-today-answer-november-28-2026"
       }
     ],
     "trending_movies": [
@@ -83,17 +76,17 @@
       },
       {
         "rank": 2,
-        "image": "https://image.tmdb.org/t/p/w200/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-        "title": "Street Fighter",
-        "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrio...",
-        "source_link": "https://www.themoviedb.org/movie/1153576"
-      },
-      {
-        "rank": 3,
         "image": "https://image.tmdb.org/t/p/w200/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
         "title": "Avengers: Doomsday",
         "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encounte...",
         "source_link": "https://www.themoviedb.org/movie/1003596"
+      },
+      {
+        "rank": 3,
+        "image": "https://image.tmdb.org/t/p/w200/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
+        "title": "Street Fighter",
+        "description": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrio...",
+        "source_link": "https://www.themoviedb.org/movie/1153576"
       },
       {
         "rank": 4,
@@ -104,45 +97,45 @@
       },
       {
         "rank": 5,
-        "image": "https://image.tmdb.org/t/p/w200/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
-        "title": "The Hunchback, Soul of Paris",
-        "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible lo...",
-        "source_link": "https://www.themoviedb.org/movie/1480665"
+        "image": "https://image.tmdb.org/t/p/w200/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+        "title": "Dune: Part Three",
+        "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as ol...",
+        "source_link": "https://www.themoviedb.org/movie/1170608"
       },
       {
         "rank": 6,
-        "image": "https://image.tmdb.org/t/p/w200/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-        "title": "The Odyssey",
-        "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to c...",
-        "source_link": "https://www.themoviedb.org/movie/1368337"
-      },
-      {
-        "rank": 7,
         "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
         "title": "Spider-Man: Brand New Day",
         "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
         "source_link": "https://www.themoviedb.org/movie/969681"
       },
       {
-        "rank": 8,
+        "rank": 7,
         "image": "https://image.tmdb.org/t/p/w200/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
         "title": "Hexed",
         "description": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled...",
         "source_link": "https://www.themoviedb.org/movie/1538497"
       },
       {
+        "rank": 8,
+        "image": "https://image.tmdb.org/t/p/w200/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+        "title": "The Hunchback, Soul of Paris",
+        "description": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible lo...",
+        "source_link": "https://www.themoviedb.org/movie/1480665"
+      },
+      {
         "rank": 9,
-        "image": "https://image.tmdb.org/t/p/w200/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-        "title": "You Can See Everything",
-        "description": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every mo...",
-        "source_link": "https://www.themoviedb.org/movie/1765072"
+        "image": "https://image.tmdb.org/t/p/w200/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+        "title": "The Odyssey",
+        "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to c...",
+        "source_link": "https://www.themoviedb.org/movie/1368337"
       },
       {
         "rank": 10,
-        "image": "https://image.tmdb.org/t/p/w200/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-        "title": "Dune: Part Three",
-        "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as ol...",
-        "source_link": "https://www.themoviedb.org/movie/1170608"
+        "image": "https://image.tmdb.org/t/p/w200/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+        "title": "The Mosquito Bowl",
+        "description": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war....",
+        "source_link": "https://www.themoviedb.org/movie/1458300"
       }
     ]
   }
