@@ -1,85 +1,106 @@
 {
-  "last_updated": "December 02, 2026, 01:01 UTC",
+  "last_updated": "December 02, 2026, 23:45 UTC",
   "categories": {
     "tech_news": [
       {
         "rank": 1,
-        "image": "https://i.pcmag.com/imagery/articles/07vmHwVouoxchDiwyPZ7tb1-1.fit_lim.size_1200x630.v1796076185.png",
-        "title": "Cyber Monday Laptop Deals Are Here: Save Hundreds on Acer, Asus, Dell, HP, Samsung, and More - PCMag",
-        "description": "We've got massive price cuts on tons of different laptops for the holiday shopping weekend, including big discounts on top-rated models.",
-        "source_link": "https://www.pcmag.com/news/laptop-deals-acer-asus-dell-hp-samsung-cyber-monday-2026"
+        "image": "https://s.yimg.com/lo/mysterio/api/7c94da8f06b247ce963aafe04167f7918766b855d5c9bb1aced7a362e76a9768/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fextended-tech_2921.jpg",
+        "title": "The only Cyber Monday tech deals still live: Apple, Bose, Samsung and more sales that are actually good this year - Yahoo Tech",
+        "description": "Our tech experts have been hard at work hunting down the best Cyber Monday discounts on top-rated gadgets from all the best brands.",
+        "source_link": "https://tech.yahoo.com/deals/breaking-news/live/the-only-cyber-monday-tech-deals-still-live-apple-bose-samsung-and-more-sales-that-are-actually-good-this-year-113158545.html"
       },
       {
         "rank": 2,
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png",
-        "title": "Valve cancels its next Steam Next Fest amid a glut of AI-aided demos - Ars Technica",
-        "description": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-        "source_link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/06/Android-17-launch-logo-7.jpg?quality=82&strip=all&resize=1200,628",
+        "title": "Android 17 QPR3 Beta 5 rolling out for Pixel - 9to5Google",
+        "description": "Google is rolling out Android 17 QPR3 Beta 5 for Pixel devices today. Here\u2019s everything new in Android 17 QPR3...",
+        "source_link": "http://9to5google.com/2026/12/01/android-17-qpr3-beta-5-pixel/"
       },
       {
         "rank": 3,
-        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261127-CM-apple-kb-main-V1-7378c5.png",
-        "title": "Apple Cyber Monday deals: Apple watch series 12, ipads, AirPods and more are up to 40% off - NBC News",
-        "description": "Shop the best Cyber Monday Apple deals before they sell out. Find top discounts on popular Apple products from iPads, AirPods and more.",
-        "source_link": "https://www.nbcnews.com/select/shopping/apple-cyber-monday-deals-2026-rcna611900"
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK093_Google_05.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "title": "Google reportedly plans to \u2018fundamentally shift\u2019 Search with AI - The Verge",
+        "description": "Google is planning to turn Search into a \u201cpersonal knowledge agent\u201d that knows your interests and can perform actions for you, according to a report from Business Insider.",
+        "source_link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
       },
       {
         "rank": 4,
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-RED-product-lineup-1152x648.jpg",
-        "title": "Apple launches its first (RED) products in three years - Ars Technica",
-        "description": "(RED) Apple products return for World AIDS day.",
-        "source_link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/"
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/ss_39f75ae27f9b1a9c8d2d6ed93c672e88dac75943.1920x1080.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+        "title": "Amazon and Best Buy are running \u2018buy two get one free\u2019 video game sales - The Verge",
+        "description": "Cyber Monday may be over, but you can still score a free game in these \u201cbuy two get one free\u201d sales at both Best Buy and Amazon.",
+        "source_link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale"
       },
       {
         "rank": 5,
-        "image": "https://kotaku.com/app/uploads/2025/06/07af7ecb1a606d9c8805d9792fc34fef.jpg",
-        "title": "This Is One Of The Most In-Depth Looks At Why Dragon Age: The Veilguard\u2019s Development Was So Tumultuous - Kotaku",
-        "description": "Mark Darrah says that The Veilguard begins around when the original game pitch would have ended",
-        "source_link": "https://kotaku.com/dragon-age-veilguard-bioware-dreadwolf-solas-development-canceled-2001001974"
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/claude.webp?resize=1200,628",
+        "title": "Anthropic just released the first Claude app for Apple Watch - 9to5Mac",
+        "description": "Claude users can now access Anthropic\u2019s AI tools directly on the Apple Watch. The latest version of Claude\u2019s iPhone app...",
+        "source_link": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/"
       },
       {
         "rank": 6,
-        "image": "https://helios-i.mashable.com/imagery/articles/056kY2lZEj0cu393q9cRTPp/hero-image.fill.size_1200x675.v1796062570.jpg",
-        "title": "'GTA 6' November 30 update patch notes: The biggest changes and fixes - Mashable",
-        "description": "What did Rockstar fix up this time?",
-        "source_link": "https://mashable.com/entertainment/gta-6-november-30-update-patch-notes"
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/0.-Header-1152x648.jpg",
+        "title": "New Android drop makes it easier to multitask, share photos, and keep up with email - Ars Technica",
+        "description": "New features are rolling out on Android starting today.",
+        "source_link": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/"
       },
       {
         "rank": 7,
-        "image": "https://www.techpowerup.com/img/I0YStLVWPONlES4X.jpg",
-        "title": "Arc Raiders Gets Permanent PvE Mode in December Update After Overwhelming Community Demand - TechPowerUp",
-        "description": "Embark Studios recently completed its latest in-game test of a PvE mode for Arc Raiders, announcing afterward that it would be analyzing the data and making a decision about the potential implementation of a permanent PvE mode in November. Now, with but a nic\u2026",
-        "source_link": "https://www.techpowerup.com/355331/arc-raiders-gets-permanent-pve-mode-in-december-update-after-overwhelming-community-demand"
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/08/pixel-11-watch-5-fuchsia-1.jpg?quality=82&strip=all&resize=1200,628",
+        "title": "Wear OS 7.1 December update rolling out to Pixel Watch 5, 4, & 3 - 9to5Google",
+        "description": "As previewed with the November 2026 Pixel Drop, Google is now rolling out Wear OS 7.1 to the Pixel Watch 3, 4, and 5.",
+        "source_link": "http://9to5google.com/2026/12/01/wear-os-7-1-pixel-watch-update/"
+      },
+      {
+        "rank": 8,
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/GettyImages-1245081557-1024x648.jpg",
+        "title": "Best Buy confirms Blu-ray discs are returning to most of its stores - Ars Technica",
+        "description": "Best Buy said it would stop selling physical movie discs in 2024.",
+        "source_link": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/"
+      },
+      {
+        "rank": 9,
+        "image": "https://www.trueachievements.com/imgs/181526/xbox-game-pass-leaving-games.jpg",
+        "title": "Xbox Game Pass loses 13 games in December 2026 - TrueAchievements",
+        "description": "Another 13 games, including Lost Records: Bloom & Rage, A Game About Digging A Hole, and Final Fantasy, will leave Xbox Game Pass in December 2026.",
+        "source_link": "https://www.trueachievements.com/news/xbox-game-pass-leaving-soon-december-2026"
+      },
+      {
+        "rank": 10,
+        "image": "https://www.yourtango.com/sites/default/files/image_blog/2026-12/zodiac-signs-abundance-luck-december-2-2026.png",
+        "title": "4 Zodiac Signs Attract Emotional Abundance & Luck When Jupiter Trines Chiron On December 2 - YourTango",
+        "description": "There are four zodiac signs attracting abundance and luck on December 2, 2026. Jupiter trines Chiron on Wednesday and heals Sagittarius, Aries, Leo, and Gemini.",
+        "source_link": "https://www.yourtango.com/zodiac/zodiac-signs-abundance-luck-december-2-2026"
       }
     ],
     "trending_movies": [
       {
         "rank": 1,
-        "image": "https://image.tmdb.org/t/p/w200/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
-        "title": "Whalefall",
-        "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massiv...",
-        "source_link": "https://www.themoviedb.org/movie/1255833"
+        "image": "https://image.tmdb.org/t/p/w200/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+        "title": "The Man with the Bag",
+        "description": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a...",
+        "source_link": "https://www.themoviedb.org/movie/1137888"
       },
       {
         "rank": 2,
-        "image": "https://image.tmdb.org/t/p/w200/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+        "image": "https://image.tmdb.org/t/p/w200/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
         "title": "Avengers: Doomsday",
         "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encounte...",
         "source_link": "https://www.themoviedb.org/movie/1003596"
       },
       {
         "rank": 3,
-        "image": "https://image.tmdb.org/t/p/w200/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
-        "title": "Dune: Part Three",
-        "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as ol...",
-        "source_link": "https://www.themoviedb.org/movie/1170608"
+        "image": "https://image.tmdb.org/t/p/w200/umvhsREOf98f4T6F1MIa6XlSJz6.jpg",
+        "title": "In a Holidaze",
+        "description": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the sam...",
+        "source_link": "https://www.themoviedb.org/movie/1588626"
       },
       {
         "rank": 4,
-        "image": "https://image.tmdb.org/t/p/w200/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th H...",
-        "source_link": "https://www.themoviedb.org/movie/1300968"
+        "image": "https://image.tmdb.org/t/p/w200/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
+        "title": "Whalefall",
+        "description": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massiv...",
+        "source_link": "https://www.themoviedb.org/movie/1255833"
       },
       {
         "rank": 5,
@@ -90,10 +111,10 @@
       },
       {
         "rank": 6,
-        "image": "https://image.tmdb.org/t/p/w200/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-        "title": "Clayface",
-        "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribl...",
-        "source_link": "https://www.themoviedb.org/movie/1400940"
+        "image": "https://image.tmdb.org/t/p/w200/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+        "title": "Dune: Part Three",
+        "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as ol...",
+        "source_link": "https://www.themoviedb.org/movie/1170608"
       },
       {
         "rank": 7,
@@ -104,17 +125,17 @@
       },
       {
         "rank": 8,
-        "image": "https://image.tmdb.org/t/p/w200/2LJy4MIFK658ix4mWHYwBAS6aKv.jpg",
-        "title": "Star Wars: Starfighter",
-        "description": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a cra...",
-        "source_link": "https://www.themoviedb.org/movie/1417668"
-      },
-      {
-        "rank": 9,
         "image": "https://image.tmdb.org/t/p/w200/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
         "title": "The Odyssey",
         "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to c...",
         "source_link": "https://www.themoviedb.org/movie/1368337"
+      },
+      {
+        "rank": 9,
+        "image": "https://image.tmdb.org/t/p/w200/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th H...",
+        "source_link": "https://www.themoviedb.org/movie/1300968"
       },
       {
         "rank": 10,
