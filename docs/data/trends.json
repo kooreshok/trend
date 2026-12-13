@@ -1,69 +1,76 @@
 {
-  "last_updated": "December 13, 2026, 06:11 UTC",
+  "last_updated": "December 13, 2026, 22:30 UTC",
   "categories": {
     "tech_news": [
       {
         "rank": 1,
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png",
-        "title": "Discord is ditching Electron for a new Rust-based client - Ars Technica",
-        "description": "Discord Phoenix promises faster load times and a smaller memory footprint.",
-        "source_link": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/"
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0.10125%2C0%2C99.7975%2C100&w=1200",
+        "title": "Researchers derailed AI cyberattacks with video games - The Verge",
+        "description": "Tracebit was able to distract AI agents from hacking a system with Tetris, NetHack, and Frogger.",
+        "source_link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
       },
       {
         "rank": 2,
-        "image": "https://kotaku.com/app/uploads/2026/12/GettyImages-2309318219-e1797019081587.jpg",
-        "title": "The Internet Reacts To The Game Awards 2026 - Kotaku",
-        "description": "It was a night full of ups and almost no downs",
-        "source_link": "https://kotaku.com/the-internet-reacts-to-the-game-awards-2026-2001007921"
+        "image": "https://wpassets.halowaypoint.com/wp-content/2026/12/FF_Clean.jpg",
+        "title": "Firefight Winter Update: Firefight, Theater, and more - Halo Waypoint",
+        "description": "<p>Fight or fall. Firefight is back and meaner than ever in December 15\u2019s free Halo: Campaign Evolved update. Each wave of Halo\u2019s classic PvE survival gauntlet spawns a bigger, badder batch of alien uglies, and it\u2019s up to your team of four Spartans to hold th\u2026",
+        "source_link": "https://www.halowaypoint.com/news/firefight-winter-update-firefight-theater-and-more"
       },
       {
         "rank": 3,
-        "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/11/21fcd669/bioshock_03.jpg.webp",
-        "title": "BioShock Remake Will Include Dual-Wielding, Thank Goodness, And We'll See The Game Again In August - Game Informer",
-        "description": "Though you can dual-wield in BioShock 2, the original BioShock lets you either use a weapon or a plasmid but not both at the same time. - Game Informer",
-        "source_link": "https://gameinformer.com/2026/12/11/bioshock-remake-will-include-dual-wielding-thank-goodness-and-well-see-the-game-again-in"
+        "image": "https://cdn.videocardz.com/1/2026/12/GTA6-PC_vcz.webp",
+        "title": "First PC gamers report finishing GTA VI before official GTA VI on PC - VideoCardz.com",
+        "description": "A PC gamer reports completing GTA VI on a GeForce RTX 5060 before its official PC release. The new Vodka build is making the unofficial port more accessible to mid-range gaming systems.",
+        "source_link": "https://videocardz.com/newz/first-pc-gamers-report-finishing-gta-vi-before-official-gta-vi-on-pc"
       },
       {
         "rank": 4,
-        "image": "https://image.theregister.com/5314340.jpg?imageId=5314340&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-        "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS - The Register",
-        "description": "'One of the most dangerous vulnerabilities I\u2019ve seen in my career,' ThreatLocker CEO tells The Reg",
-        "source_link": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
+        "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-04-12/2-share-iawpkcrmzb.jpg",
+        "title": "Black Library Live at Warhammer World \u2013 All the reveals - Warhammer Community",
+        "description": "New novels from across the worlds of Warhammer.",
+        "source_link": "https://www.warhammer-community.com/articles/1l9ywyxl/black-library-live-at-warhammer-world-all-the-reveals"
       },
       {
         "rank": 5,
-        "image": "https://cdn.newser.com/image/1729891-12-20261211130802.jpeg",
-        "title": "Grand Theft Auto Steals Retirees' Hearts - Newser",
-        "description": "Residents at French retirement home ease loneliness, have some fun with the video game",
-        "source_link": "https://www.newser.com/story/401502/grand-theft-auto-steals-retirees-hearts.html"
+        "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta61.JPG?w=1600&h=900&fit=crop",
+        "title": "Naughty Dog Veteran on GTA 6: \u2018They\u2019re Skating to Where We\u2019ve Been for a Very Long Time\u2019 - Polygon.com",
+        "description": "Naughty Dog veteran sees a link between his new studio's debut game, Crossfire, and Grand Theft Auto 6.",
+        "source_link": "https://www.polygon.com/crossfire-gta-6-interview-taylor-kurosaki/"
       },
       {
         "rank": 6,
-        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Pixel-11-Pro-Youtube-Music.jpg?quality=82&strip=all&resize=1200,628",
-        "title": "YouTube Music Now Playing redesign adds split view for Lyrics on Android - 9to5Google",
-        "description": "YouTube Music for Android is rolling out a redesign of the Now Playing screen that adds a split view for Lyrics and other screens.",
-        "source_link": "http://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split/"
+        "image": "https://nintendoeverything.com/wp-content/uploads/Spyro-A-Realm-Beyond-release-date-physical.jpg",
+        "title": "Spyro: A Realm Beyond reveals release date, new trailer, more [update: potential game-key card] - Nintendo Everything",
+        "description": "December 10: We have a ton of Spyro: A Realm Beyond news, including the game\u2019s release date, confirmation of Nintendo Switch 2 physical release, and a new trailer. The game is set to arrive on April 2, 2027. On Nintendo Switch 2, we\u2019ll be getting the full gam\u2026",
+        "source_link": "https://nintendoeverything.com/spyro-a-realm-beyond-reveals-release-date-nintendo-switch-2-physical-release-new-trailer-more/"
       },
       {
         "rank": 7,
-        "image": "https://images.purexbox.com/f62b771425172/1280x720.jpg",
-        "title": "Star Wars: KOTOR Remake Dev Explains Why Xbox Game Pass Mention Was Removed - Pure Xbox",
-        "description": "\"There are lots of people that interact with the assets that get uploaded\"",
-        "source_link": "https://www.purexbox.com/news/2026/12/star-wars-kotor-remake-dev-explains-why-xbox-game-pass-mention-was-removed"
+        "image": null,
+        "title": "\u2018GTA 6\u2019 Needs To Let Jason And Lucia Rest, Literally - Forbes",
+        "description": null,
+        "source_link": "https://www.forbes.com/sites/paultassi/2026/12/12/gta-6-needs-to-let-jason-and-lucia-rest-literally/"
       },
       {
         "rank": 8,
-        "image": null,
-        "title": "Franchises Dominate 60% Of Announcements At The 2026 Game Awards - Forbes",
-        "description": null,
-        "source_link": "https://www.forbes.com/sites/kalaichik/2026/12/11/franchises-dominate-60-of-announcements-at-the-2026-game-awards/"
+        "image": "https://cdn.videocardz.com/1/2026/12/INTEL-ARC-PRO-B70-MXM-MOBILE-GPU-1.webp",
+        "title": "Intel's Big Battlemage goes mobile, GUNNIR reveals Arc Pro B70 MXM form factor for its Mini-PCs - VideoCardz.com",
+        "description": "GUNNIR has demonstrated an Intel Arc Pro B70 MXM graphics module alongside B50 and B60 variants. The new design targets compact and mobile workstations.",
+        "source_link": "https://videocardz.com/newz/intels-big-battlemage-goes-mobile-gunnir-reveals-arc-pro-b70-mxm-form-factor-for-its-mini-pcs"
       },
       {
         "rank": 9,
-        "image": "https://nintendoeverything.com/wp-content/uploads/How-to-access-Sea-of-Sorrow-DLC-in-Hollow-Knight-Silksong.jpg",
-        "title": "How to access Sea of Sorrow DLC in Hollow Knight: Silksong - Nintendo Everything",
-        "description": "The Hollow Knight: Silksong - Sea of Sorrow DLC just went live, and here's how you can access it on all platforms.",
-        "source_link": "https://nintendoeverything.com/how-to-access-sea-of-sorrow-dlc-in-hollow-knight-silksong/"
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/Android-Auto-interface-2.jpg?quality=82&strip=all&resize=1200,628",
+        "title": "Google opens Android Auto beta to everyone as redesign rolls out - 9to5Google",
+        "description": "The open beta is available to all users who want to try Android Auto\u2019s redesign, save for a couple of...",
+        "source_link": "http://9to5google.com/2026/12/12/google-opens-android-auto-beta-to-everyone-as-redesign-rolls-out/"
+      },
+      {
+        "rank": 10,
+        "image": "https://images.nintendolife.com/5df4d471f7c0d/1280x720.jpg",
+        "title": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released - Nintendo Life",
+        "description": "The major expansion arrives in 2027",
+        "source_link": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released"
       }
     ],
     "trending_movies": [
@@ -83,59 +90,59 @@
       },
       {
         "rank": 3,
-        "image": "https://image.tmdb.org/t/p/w200/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-        "title": "Proxies",
-        "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder....",
-        "source_link": "https://www.themoviedb.org/movie/1623160"
-      },
-      {
-        "rank": 4,
         "image": "https://image.tmdb.org/t/p/w200/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
         "title": "Dune: Part Three",
         "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as ol...",
         "source_link": "https://www.themoviedb.org/movie/1170608"
       },
       {
-        "rank": 5,
-        "image": "https://image.tmdb.org/t/p/w200/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-        "title": "Clayface",
-        "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribl...",
-        "source_link": "https://www.themoviedb.org/movie/1400940"
+        "rank": 4,
+        "image": "https://image.tmdb.org/t/p/w200/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+        "title": "Proxies",
+        "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder....",
+        "source_link": "https://www.themoviedb.org/movie/1623160"
       },
       {
-        "rank": 6,
+        "rank": 5,
         "image": "https://image.tmdb.org/t/p/w200/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
         "title": "Wildwood",
         "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark...",
         "source_link": "https://www.themoviedb.org/movie/791523"
       },
       {
+        "rank": 6,
+        "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+        "title": "Spider-Man: Brand New Day",
+        "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
+        "source_link": "https://www.themoviedb.org/movie/969681"
+      },
+      {
         "rank": 7,
-        "image": "https://image.tmdb.org/t/p/w200/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
-        "title": "How to Rob a Bank",
-        "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a ve...",
-        "source_link": "https://www.themoviedb.org/movie/1437511"
+        "image": "https://image.tmdb.org/t/p/w200/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+        "title": "Clayface",
+        "description": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribl...",
+        "source_link": "https://www.themoviedb.org/movie/1400940"
       },
       {
         "rank": 8,
-        "image": "https://image.tmdb.org/t/p/w200/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
+        "image": "https://image.tmdb.org/t/p/w200/rS1v2H1q78oW5Q4oyudbvFmTWxx.jpg",
         "title": "Batman: Knightfall Part 2: Knightquest",
         "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a ...",
         "source_link": "https://www.themoviedb.org/movie/1389765"
       },
       {
         "rank": 9,
-        "image": "https://image.tmdb.org/t/p/w200/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
-        "title": "Permafrost",
-        "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremo...",
-        "source_link": "https://www.themoviedb.org/movie/1625106"
+        "image": "https://image.tmdb.org/t/p/w200/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+        "title": "The Odyssey",
+        "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to c...",
+        "source_link": "https://www.themoviedb.org/movie/1368337"
       },
       {
         "rank": 10,
-        "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-        "title": "Spider-Man: Brand New Day",
-        "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
-        "source_link": "https://www.themoviedb.org/movie/969681"
+        "image": "https://image.tmdb.org/t/p/w200/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
+        "title": "How to Rob a Bank",
+        "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a ve...",
+        "source_link": "https://www.themoviedb.org/movie/1437511"
       }
     ]
   }
