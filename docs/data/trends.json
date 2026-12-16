@@ -1,69 +1,76 @@
 {
-  "last_updated": "December 16, 2026, 15:45 UTC",
+  "last_updated": "December 16, 2026, 22:51 UTC",
   "categories": {
     "tech_news": [
       {
         "rank": 1,
-        "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whplus-dec15-2-share-xyac4omivd.jpg",
-        "title": "Astartes II ready to make its debut on Warhammer TV - Warhammer Community",
-        "description": "The action-packed Warhammer 40,000 animation Astartes II is released this week!",
-        "source_link": "https://www.warhammer-community.com/articles/jlqnjkyy/astartes-ii-ready-to-make-its-debut-on-warhammer-tv"
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-b1.jpg?quality=82&strip=all&resize=1200,628",
+        "title": "Apple releases iOS 27.4 beta 1 for iPhone developers - 9to5Mac",
+        "description": "Apple has released iOS 27.4 beta 1 for iPhone. If last year is any indication, developers could be waiting until January for the second beta.",
+        "source_link": "https://9to5mac.com/2026/12/15/apple-releases-ios-27-4-beta-1-for-iphone/"
       },
       {
         "rank": 2,
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-Health-age-test.jpeg?quality=82&strip=all&resize=1200,628",
-        "title": "Here\u2019s what it looks like to take the \u2018brutally honest\u2019 health age test in iOS 27.3 - 9to5Mac",
-        "description": "The redesigned Health app is one of the most significant changes in iOS 27.3, and it includes a longevity feature...",
-        "source_link": "https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3/"
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
+        "title": "Google announces Lyria 4 music AI with more \"creative control\" - Ars Technica",
+        "description": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+        "source_link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
       },
       {
         "rank": 3,
-        "image": null,
-        "title": "Epic Exec Says No \u2018GTA 6\u2019 Features Are \u2018Out Of Reach Of AI\u2019 - Forbes",
-        "description": null,
-        "source_link": "https://www.forbes.com/sites/paultassi/2026/12/15/epic-exec-says-no-gta-6-features-are-out-of-reach-of-ai/"
+        "image": "https://hackaday.com/wp-content/uploads/2026/12/lg_g6_fake_test_rtings_youtube.jpg",
+        "title": "How TV Manufacturers Are Detecting TV Reviewers - Hackaday",
+        "description": "It\u2019s no surprise that manufacturers love to have their product shine in a review, but to go a step beyond merely sending so-called \u2018golden samples\u2019 and actively cheating on the te\u2026",
+        "source_link": "https://hackaday.com/2026/12/15/how-tv-manufacturers-are-detecting-tv-reviewers/"
       },
       {
         "rank": 4,
-        "image": "https://assetsio.gnwcdn.com/Ion-WoW.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-        "title": "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence - Eurogamer.net",
-        "description": "Fresh executive producer Ion Hazzikostas has pointed to a desire to prioritise quality over quantity as justification for the decision.",
-        "source_link": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence"
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&strip=all&resize=1200,628",
+        "title": "Apple Home gets upgraded in two ways with iOS 27.3 - 9to5Mac",
+        "description": "iOS 27.3 launched this week with many new features, including two changes that make Apple Home even better. Here's what's new.",
+        "source_link": "https://9to5mac.com/2026/12/15/apple-home-gets-upgraded-in-two-ways-with-ios-27-3/"
       },
       {
         "rank": 5,
-        "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024",
-        "title": "Claude now lets you create widgets on iOS and Android - TechCrunch",
-        "description": "Claude now lets you create custom widgets for your iOS and Android devices \u2014 essentially mini-apps that run on your device that you don't have to submit to an app store.",
-        "source_link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+        "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_social_share_1200x630_center,f_auto,q_auto:best/rockcms/2026-09/heart-healthy-fruits-mh-09292026-308c9b.jpg",
+        "title": "The No. 1 Best Fruits to Help Lower Your Risk of Heart Disease, Dementia and Cancer - TODAY.com",
+        "description": "Fruit has health benefits due to fiber, prebiotics, flavonoids and omega-3 fatty acids. These fruits can lower the risk of heart disease, dementia and cancer.",
+        "source_link": "https://www.today.com/health/diet-fitness/best-fruits-reduce-heart-disease-risk-cancer-dementia-high-cholesterol-rcna614575"
       },
       {
         "rank": 6,
-        "image": null,
-        "title": "You Can Play FromSoftware's The Duskbloods' Network Test on PC at 4K/60 FPS with NVIDIA DLSS - DSOGaming",
-        "description": null,
-        "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV1MzWm53QjR5M0FBSllYTk1FYkNkMGoxeHQzbUlUZ05PUVpGZHZCeVpDSHFpN25rRnhBSG81bmtNdzhoSV9FbVpKMTcyWmNaTzRnM1NWN2xTeVFCUElramRZek53SjVlZVhmT3hwY0tPaGhJZUYxdm9Zd3dYb2Q2MlFBU1dyRTg1ME13QU5sR2VPMldBOElfZVUxY3NvWE9ac2Fob3VEMnNtV0hDLXZRcVlnMThScHQxWTAwN3drQQ?oc=5"
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0363_95dd31.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "title": "Nintendo\u2019s Switch 2 Pro Controller is receiving a rare discount right now - The Verge",
+        "description": "While it resembles the original Switch Pro Controller, the updated model features extra buttons and a 3.5mm audio jack; it can also wake the Switch 2 from sleep.",
+        "source_link": "https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026"
       },
       {
         "rank": 7,
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/toast1.jpg?quality=90&strip=all&crop=0%2C10.717271201674%2C100%2C78.565457596651&w=1200",
-        "title": "Insta360\u2019s Toast is a pocket-sized color E Ink photo frame - The Verge",
-        "description": "The Toast is Insta360\u2019s new 3.7-inch digital photo frame that uses a low-power color E Ink screen so it can display your photos for months between charges.",
-        "source_link": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame"
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/04/Gemini-app-Mac-cover.jpg?quality=82&strip=all&resize=1200,628",
+        "title": "Gemini for Mac gets Messages, Mail, & other Apple integrations as computer use goes free - 9to5Google",
+        "description": "Following yesterday\u2019s Gemini agent announcement, Google is rolling out big updates for the Gemini app on Mac and Windows.",
+        "source_link": "http://9to5google.com/2026/12/15/gemini-mac-messages-mail/"
       },
       {
         "rank": 8,
-        "image": "https://images.nintendolife.com/4d0b86f911081/1280x720.jpg",
-        "title": "Professor Layton and The New World of Steam Review (Switch 2) - Nintendo Life",
-        "description": "A true gentleman says 'down with AI'",
-        "source_link": "https://www.nintendolife.com/reviews/nintendo-switch-2/professor-layton-and-the-new-world-of-steam"
+        "image": "https://cdn.videocardz.com/1/2026/12/PS6SX2-HERO.webp",
+        "title": "GTA VI now has a working PlayStation 2 emulator on PS5 - VideoCardz.com",
+        "description": "Modder Sword demonstrates GTA: Vice City Stories running inside GTA VI using a PS2 emulator, complete with controller support and memory card saves.",
+        "source_link": "https://videocardz.com/newz/gta-vi-now-has-a-working-playstation-2-emulator-on-ps5"
       },
       {
         "rank": 9,
-        "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/rumourengine-dec15-1-feature-wx3lfkyont.jpg",
-        "title": "The Rumour Engine \u2013 15th of December - Warhammer Community",
-        "description": "What could it be?",
-        "source_link": "https://www.warhammer-community.com/articles/l1ko06rq/the-rumour-engine-15th-of-december"
+        "image": "https://kotaku.com/app/uploads/2026/12/vignettegta6-1200x675.jpg",
+        "title": "GTA 6's Vignette Explained: What Is It And Can You Turn It Off - Kotaku",
+        "description": "That dark vignette at the top of the screen in GTA 6 isn't there because Jason and Lucia need to sleep",
+        "source_link": "https://kotaku.com/trying-to-get-to-the-bottom-of-one-of-gta-6s-most-debated-features-2001009336"
+      },
+      {
+        "rank": 10,
+        "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/gta6mod1.JPG?w=1600&h=900&fit=crop",
+        "title": "GTA 6's Out of Control Mods Have Pirates Feeling Smug - Polygon.com",
+        "description": "GTA 6 mods on PC and PS5 have some fans gloating about port naysayers, or to Rockstar parent company Take-Two",
+        "source_link": "https://www.polygon.com/gta-6-pc-ps5-mod-menu-leonida-fitgirlrepack-reddit-mildfrumple/"
       }
     ],
     "trending_movies": [
@@ -104,38 +111,38 @@
       },
       {
         "rank": 6,
-        "image": "https://image.tmdb.org/t/p/w200/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
-        "title": "The Champs",
-        "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service....",
-        "source_link": "https://www.themoviedb.org/movie/1620662"
-      },
-      {
-        "rank": 7,
         "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
         "title": "Spider-Man: Brand New Day",
         "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
         "source_link": "https://www.themoviedb.org/movie/969681"
       },
       {
-        "rank": 8,
+        "rank": 7,
         "image": "https://image.tmdb.org/t/p/w200/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
         "title": "Avengers: Doomsday World Premiere",
         "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chr...",
         "source_link": "https://www.themoviedb.org/movie/1870711"
       },
       {
+        "rank": 8,
+        "image": "https://image.tmdb.org/t/p/w200/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+        "title": "Give Me Some Sugah",
+        "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpec...",
+        "source_link": "https://www.themoviedb.org/movie/1559982"
+      },
+      {
         "rank": 9,
-        "image": "https://image.tmdb.org/t/p/w200/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
-        "title": "Victorian Psycho",
-        "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't...",
-        "source_link": "https://www.themoviedb.org/movie/1379486"
+        "image": "https://image.tmdb.org/t/p/w200/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
+        "title": "The Champs",
+        "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service....",
+        "source_link": "https://www.themoviedb.org/movie/1620662"
       },
       {
         "rank": 10,
-        "image": "https://image.tmdb.org/t/p/w200/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-        "title": "Proxies",
-        "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder....",
-        "source_link": "https://www.themoviedb.org/movie/1623160"
+        "image": "https://image.tmdb.org/t/p/w200/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+        "title": "Hershey",
+        "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-ma...",
+        "source_link": "https://www.themoviedb.org/movie/1461490"
       }
     ]
   }
