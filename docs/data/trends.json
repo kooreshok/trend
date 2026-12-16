@@ -1,76 +1,69 @@
 {
-  "last_updated": "December 16, 2026, 04:02 UTC",
+  "last_updated": "December 16, 2026, 15:45 UTC",
   "categories": {
     "tech_news": [
       {
         "rank": 1,
-        "image": "https://images.nintendolife.com/403982406ba9d/1280x720.jpg",
-        "title": "Nintendo Expands Switch Online's SNES Library With Three More Titles - Nintendo Life",
-        "description": "December game updates have arrived",
-        "source_link": "https://www.nintendolife.com/news/2026/12/nintendo-expands-switch-onlines-snes-library-with-three-more-titles"
+        "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/whplus-dec15-2-share-xyac4omivd.jpg",
+        "title": "Astartes II ready to make its debut on Warhammer TV - Warhammer Community",
+        "description": "The action-packed Warhammer 40,000 animation Astartes II is released this week!",
+        "source_link": "https://www.warhammer-community.com/articles/jlqnjkyy/astartes-ii-ready-to-make-its-debut-on-warhammer-tv"
       },
       {
         "rank": 2,
-        "image": "https://assets-prd.ignimgs.com/2026/11/23/gta-6-secret-blogroll-1795445757736.jpg?width=1280&format=jpg&auto=webp&quality=80",
-        "title": "Epic Games Exec Says AI Could Make a Game Like GTA 6 In Just a Few Months, Upsetting the Internet in the Process - IGN",
-        "description": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.",
-        "source_link": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai"
+        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-Health-age-test.jpeg?quality=82&strip=all&resize=1200,628",
+        "title": "Here\u2019s what it looks like to take the \u2018brutally honest\u2019 health age test in iOS 27.3 - 9to5Mac",
+        "description": "The redesigned Health app is one of the most significant changes in iOS 27.3, and it includes a longevity feature...",
+        "source_link": "https://9to5mac.com/2026/12/15/heres-what-it-looks-like-to-take-the-brutally-honest-health-age-test-in-ios-27-3/"
       },
       {
         "rank": 3,
-        "image": "https://www.techpowerup.com/img/rR4Ii3UgD2WJ29PQ.jpg",
-        "title": "Microsoft Rebuilds the Xbox PC App in Rust, Cuts Startup Time to 1.7 Seconds - TechPowerUp",
-        "description": "It looks like Microsoft is hard at work trying to improve its Xbox app, and it has just posted some promising results. According to CEO Asha Sharma's X post, a small team rewrote the Xbox app in Rust, and it now boots in under two seconds while using 70% less\u2026",
-        "source_link": "https://www.techpowerup.com/355813/microsoft-rebuilds-the-xbox-pc-app-in-rust-cuts-startup-time-to-1-7-seconds"
+        "image": null,
+        "title": "Epic Exec Says No \u2018GTA 6\u2019 Features Are \u2018Out Of Reach Of AI\u2019 - Forbes",
+        "description": null,
+        "source_link": "https://www.forbes.com/sites/paultassi/2026/12/15/epic-exec-says-no-gta-6-features-are-out-of-reach-of-ai/"
       },
       {
         "rank": 4,
-        "image": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/07-2.jpg",
-        "title": "Apple Delaying AI Listening Features on Apple Watch After Backlash - 404 Media",
-        "description": "Earlier this month, 404 Media showed how the new Siri Recap and Live Rewind features captured conversations of strangers without their knowledge or consent. States said they were looking into the issue, and now Apple says it will delay the features\u2019 rollout.",
-        "source_link": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/"
+        "image": "https://assetsio.gnwcdn.com/Ion-WoW.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+        "title": "World of Warcraft just got a new executive producer, and his first major change is to kill the disastrous eight week patch cadence - Eurogamer.net",
+        "description": "Fresh executive producer Ion Hazzikostas has pointed to a desire to prioritise quality over quantity as justification for the decision.",
+        "source_link": "https://www.eurogamer.net/world-of-warcraft-executive-producer-kills-8-week-patch-cadence"
       },
       {
         "rank": 5,
-        "image": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F97%2F94%2F2711b1d149fdb993c26c3adfeb8d%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2308310918",
-        "title": "Hackers targeted over 80 federal, state, local government agencies through Microsoft flaw - Politico",
-        "description": "New research found that Chinese-speaking hackers exploited the NemesIIS vulnerability in Microsoft\u2019s .NET software framework to target agencies with critical national security functions.",
-        "source_link": "https://www.politico.com/news/2026/12/14/hackers-microsoft-nemesiis-vulnerability-01210254"
+        "image": "https://techcrunch.com/wp-content/uploads/2026/06/Claude-photo.jpg?w=1024",
+        "title": "Claude now lets you create widgets on iOS and Android - TechCrunch",
+        "description": "Claude now lets you create custom widgets for your iOS and Android devices \u2014 essentially mini-apps that run on your device that you don't have to submit to an app store.",
+        "source_link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
       },
       {
         "rank": 6,
-        "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/ambrosia_06.jpg?w=1600&h=900&fit=crop",
-        "title": "'GTA 6' Fans Are Using Poop Sprays To Pull Off Perfect Robberies - Polygon.com",
-        "description": "Using farm manure is the latest OP strategy for GTA 6 robberies and heists",
-        "source_link": "https://www.polygon.com/gta-6-poop-manure-heist-robbery-trick-method-where-to-find-tractor/"
+        "image": null,
+        "title": "You Can Play FromSoftware's The Duskbloods' Network Test on PC at 4K/60 FPS with NVIDIA DLSS - DSOGaming",
+        "description": null,
+        "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV1MzWm53QjR5M0FBSllYTk1FYkNkMGoxeHQzbUlUZ05PUVpGZHZCeVpDSHFpN25rRnhBSG81bmtNdzhoSV9FbVpKMTcyWmNaTzRnM1NWN2xTeVFCUElramRZek53SjVlZVhmT3hwY0tPaGhJZUYxdm9Zd3dYb2Q2MlFBU1dyRTg1ME13QU5sR2VPMldBOElfZVUxY3NvWE9ac2Fob3VEMnNtV0hDLXZRcVlnMThScHQxWTAwN3drQQ?oc=5"
       },
       {
         "rank": 7,
-        "image": "https://kotaku.com/app/uploads/2026/12/mantle-vault.jpg",
-        "title": "World Of Warcraft's Next Major Patch Delayed After Multiple Messy Releases - Kotaku",
-        "description": "'Quantity and frequency of updates don't mean much if quality suffers for it'",
-        "source_link": "https://kotaku.com/world-of-warcrafts-next-major-patch-delayed-after-multiple-messy-releases-2001008609"
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/toast1.jpg?quality=90&strip=all&crop=0%2C10.717271201674%2C100%2C78.565457596651&w=1200",
+        "title": "Insta360\u2019s Toast is a pocket-sized color E Ink photo frame - The Verge",
+        "description": "The Toast is Insta360\u2019s new 3.7-inch digital photo frame that uses a low-power color E Ink screen so it can display your photos for months between charges.",
+        "source_link": "https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame"
       },
       {
         "rank": 8,
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k-1152x648.jpg",
-        "title": "Two of NASA\u2019s next three private astronaut missions have no ride to space - Ars Technica",
-        "description": "Only Vast Space has secured transportation for its mission to the ISS.",
-        "source_link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/"
+        "image": "https://images.nintendolife.com/4d0b86f911081/1280x720.jpg",
+        "title": "Professor Layton and The New World of Steam Review (Switch 2) - Nintendo Life",
+        "description": "A true gentleman says 'down with AI'",
+        "source_link": "https://www.nintendolife.com/reviews/nintendo-switch-2/professor-layton-and-the-new-world-of-steam"
       },
       {
         "rank": 9,
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/skydive-chatgpt-openai.webp?resize=1200,628",
-        "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT - 9to5Mac",
-        "description": "Following this morning\u2019s \u201cDive in\u201d teaser, OpenAI has unveiled Skydive, a new feature in ChatGPT for Mac. OpenAI says Skydive...",
-        "source_link": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/"
-      },
-      {
-        "rank": 10,
-        "image": "https://storage.ghost.io/c/30/f5/30f5b1bb-84ee-4c26-b446-fb9a5e512994/content/images/size/w1200/2026/12/Screenshot-2026-12-14-at-1.50.34---PM-1.png",
-        "title": "Paranoia Over AI Is Eating Fortnite Alive - Aftermath",
-        "description": "Players are seeing AI everywhere in Fortnite's new season, and Epic's top brass isn't helping matters",
-        "source_link": "https://aftermath.site/fortnite-ai-paranoia/"
+        "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/rumourengine-dec15-1-feature-wx3lfkyont.jpg",
+        "title": "The Rumour Engine \u2013 15th of December - Warhammer Community",
+        "description": "What could it be?",
+        "source_link": "https://www.warhammer-community.com/articles/l1ko06rq/the-rumour-engine-15th-of-december"
       }
     ],
     "trending_movies": [
@@ -83,7 +76,7 @@
       },
       {
         "rank": 2,
-        "image": "https://image.tmdb.org/t/p/w200/glt0v4I89rMWstDNCaFXc5SNyO1.jpg",
+        "image": "https://image.tmdb.org/t/p/w200/4JUv2TCQ8nOE5joqLvmBc4KTv9.jpg",
         "title": "Dune: Part Three",
         "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as ol...",
         "source_link": "https://www.themoviedb.org/movie/1170608"
@@ -104,45 +97,45 @@
       },
       {
         "rank": 5,
-        "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-        "title": "Spider-Man: Brand New Day",
-        "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
-        "source_link": "https://www.themoviedb.org/movie/969681"
-      },
-      {
-        "rank": 6,
         "image": "https://image.tmdb.org/t/p/w200/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
         "title": "The Only Living Pickpocket in New York",
         "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash hav...",
         "source_link": "https://www.themoviedb.org/movie/1458099"
       },
       {
+        "rank": 6,
+        "image": "https://image.tmdb.org/t/p/w200/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
+        "title": "The Champs",
+        "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service....",
+        "source_link": "https://www.themoviedb.org/movie/1620662"
+      },
+      {
         "rank": 7,
+        "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+        "title": "Spider-Man: Brand New Day",
+        "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
+        "source_link": "https://www.themoviedb.org/movie/969681"
+      },
+      {
+        "rank": 8,
+        "image": "https://image.tmdb.org/t/p/w200/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+        "title": "Avengers: Doomsday World Premiere",
+        "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chr...",
+        "source_link": "https://www.themoviedb.org/movie/1870711"
+      },
+      {
+        "rank": 9,
         "image": "https://image.tmdb.org/t/p/w200/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
         "title": "Victorian Psycho",
         "description": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't...",
         "source_link": "https://www.themoviedb.org/movie/1379486"
       },
       {
-        "rank": 8,
-        "image": "https://image.tmdb.org/t/p/w200/zLttIeKvJdJyacMRMUNknlL3QHW.jpg",
-        "title": "The Champs",
-        "description": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service....",
-        "source_link": "https://www.themoviedb.org/movie/1620662"
-      },
-      {
-        "rank": 9,
-        "image": "https://image.tmdb.org/t/p/w200/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-        "title": "Bad Day",
-        "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter....",
-        "source_link": "https://www.themoviedb.org/movie/1515392"
-      },
-      {
         "rank": 10,
-        "image": "https://image.tmdb.org/t/p/w200/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-        "title": "The Odyssey",
-        "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to c...",
-        "source_link": "https://www.themoviedb.org/movie/1368337"
+        "image": "https://image.tmdb.org/t/p/w200/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+        "title": "Proxies",
+        "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder....",
+        "source_link": "https://www.themoviedb.org/movie/1623160"
       }
     ]
   }
