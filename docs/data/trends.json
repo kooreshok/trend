@@ -1,69 +1,76 @@
 {
-  "last_updated": "December 17, 2026, 09:24 UTC",
+  "last_updated": "December 17, 2026, 16:13 UTC",
   "categories": {
     "tech_news": [
       {
         "rank": 1,
+        "image": "https://s.yimg.com/lo/mysterio/api/1c3d8f55fd5a33fe321d332c953a2fcd79a2686272adcfc2f8a079e3b223a91d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7921cbc5-2ef1-4ae3-ac17-a96bf9fdbc1e",
+        "title": "OpenAI's Skydive kicks off a new era of self-driving computers - Yahoo Finance",
+        "description": "Skydive's bright idea of vibe computing with your voice strikes an important inflection point.",
+        "source_link": "https://finance.yahoo.com/technology/article/openais-skydive-kicks-off-a-new-era-of-self-driving-computers-110000872.html"
+      },
+      {
+        "rank": 2,
+        "image": "https://www.trueachievements.com/imgs/181876/boomerang-fu-pulled-from-xbox-store-as-developer-joins-microsoft-boycott.jpg",
+        "title": "Boomerang Fu pulled from Xbox store in support of BDS boycott against Microsoft - TrueAchievements",
+        "description": "After developer House House delisted Untitled Goose Game on Xbox and called for a boycott of the platform, Cranky Watermelon has now pulled Boomerang Fu from Xbox.",
+        "source_link": "https://www.trueachievements.com/news/boomerang-fu-pulled-from-xbox-store-in-support-of-bds-boycott-against-microsoft"
+      },
+      {
+        "rank": 3,
+        "image": "https://i.insider.com/6b205ab04fa8f1b815ac271e?width=1200&format=jpeg",
+        "title": "Claude found a possible dwarf planet in hours. Can scientists keep up with what AI discovers? - Business Insider",
+        "description": "Anthropic's Claude found a potential dwarf planet in five hours. AI is raising a profound question about the future of scientific understanding.",
+        "source_link": "https://www.businessinsider.com/anthropic-claude-dwarf-planet-ai-scientific-discovery-2026-12#article"
+      },
+      {
+        "rank": 4,
+        "image": "https://images.macrumors.com/t/sYqzWX0eBI9XaeHIY326pi8NlQM=/2500x/article-new/2026/12/AirPods-Max-3-Feature.jpg",
+        "title": "AirPods Max 3: Everything to Expect - MacRumors",
+        "description": "Apple's next-generation AirPods Max could launch as soon as next year, following this year's update focused on the H2 chip and new audio...",
+        "source_link": "https://www.macrumors.com/2026/12/16/airpods-max-3-everything-to-expect/"
+      },
+      {
+        "rank": 5,
         "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/microsoft365.jpg",
         "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks - BleepingComputer",
         "description": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds.",
         "source_link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/"
       },
       {
-        "rank": 2,
+        "rank": 6,
         "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/03/galaxy-s26-ultra-charger.JPG?w=1600&h=900&fit=crop",
         "title": "The latest Galaxy S27 Pro leak reveals what fans feared most - Android Police",
         "description": "A glimpse of the final Galaxy S27 Pro design",
         "source_link": "https://www.androidpolice.com/samsung-galaxy-s27-pro-leaks-reveal-what-fans-feared-most/"
       },
       {
-        "rank": 3,
+        "rank": 7,
         "image": "https://nintendoeverything.com/wp-content/uploads/Fire-Emblem-Fortunes-Weave-1.2.0-update.jpg",
         "title": "Fire Emblem: Fortune\u2019s Weave 1.2.0 update out now, patch notes - Nintendo Everything",
         "description": "Fire Emblem: Fortune's Weave goes live with a major version 1.2.0 update on Nintendo Switch 2, and here are the patch notes.",
         "source_link": "https://nintendoeverything.com/fire-emblem-fortunes-weave-1-2-0-update-out-now-patch-notes/"
       },
       {
-        "rank": 4,
+        "rank": 8,
+        "image": "https://cdn.mos.cms.futurecdn.net/P3EHXj4Lw4CYNNxDdtpLBA-2560-80.jpg",
+        "title": "Gaming analyst: \"Microsoft will kick off plans to spin off Xbox\" in 2027 \u2014 will he be right? - Windows Central",
+        "description": "The predictions of Xbox's demise are already spinning up ahead of 2027, with Alinea head of market analysis predicting the end of Xbox at Microsoft next year.",
+        "source_link": "https://www.windowscentral.com/gaming/xbox/gaming-analyst-microsoft-will-kick-off-plans-to-spin-off-xbox-in-2027"
+      },
+      {
+        "rank": 9,
         "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
         "title": "Sky blue is the future of LG\u2019s RGB LED TVs - The Verge",
         "description": "The next iteration of LG\u2019s RGB LED TV, to be shown at CES, will include a cyan LED grouped with red, green, and blue LEDs to provide the backlight for the 2027 TV.\ufeff",
         "source_link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"
       },
       {
-        "rank": 5,
-        "image": "https://images.macrumors.com/t/-kUMCQQzHLSpaqRq7VoSMHzHIug=/2500x/article-new/2026/09/iOS-27.4-Next-to-iPhone.jpg",
-        "title": "Everything New in iOS 27.4 Beta 1 - MacRumors",
-        "description": "After releasing iOS 27.3, Apple wasted no time moving on to the next beta. iOS 27.4 is now available for developers. iOS updates that are tested...",
-        "source_link": "https://www.macrumors.com/guide/ios-27-4-beta-features/"
-      },
-      {
-        "rank": 6,
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/openai-skydive.jpg?quality=82&strip=all&resize=1200,628",
-        "title": "This clever workaround lets ChatGPT\u2019s Skydive interact with your iPhone - 9to5Mac",
-        "description": "While ChatGPT\u2019s new agentic computer operator only works on the Mac, there is a workaround that allows it to control your iPhone as well.",
-        "source_link": "https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/"
-      },
-      {
-        "rank": 7,
-        "image": "https://assets-prd.ignimgs.com/2026/12/11/manni-perez-1280-1796952010720.jpg?width=1280&format=jpg&auto=webp&quality=80",
-        "title": "From SVU to Jessica Jones, GTA 6 Star Manni L. Perez Acted in Several Big TV Series Before Her Video Game Fame - IGN",
-        "description": "Manni L. Perez is best known for playing Lucia Caminos in GTA 6, but did you know that she\u2019s also performed in major shows like Law and Order: SVU and Jessica Jones?",
-        "source_link": "https://www.ign.com/articles/manni-l-perezs-game-awards-win-has-fans-going-down-the-rabbit-hole-of-her-past-roles"
-      },
-      {
-        "rank": 8,
-        "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/professor-layton-and-the-new-world-of-steam.webp?w=1600&h=900&fit=crop",
-        "title": "Professor Layton and the New World of Steam Is a Baffling, Illogical Mess (Review) - Polygon.com",
-        "description": "Professor Layton and the New World of Steam delivers reliably fun puzzles, but its confounding story is hard to ignore.",
-        "source_link": "https://www.polygon.com/professor-layton-and-the-new-world-of-steam-review/"
-      },
-      {
-        "rank": 9,
-        "image": "https://kotaku.com/app/uploads/2026/12/HOLES-kotaku-yellow-1200x675.jpg",
-        "title": "The 11 Best Strategy And Tactics Games Of 2026 - Kotaku",
-        "description": "Here are our recommendations to get you strategy-pilled",
-        "source_link": "https://kotaku.com/the-best-strategy-and-tactics-games-of-2026-2001009421"
+        "rank": 10,
+        "image": "https://kotaku.com/app/uploads/2026/12/steam-down-1200x675.jpg",
+        "title": "Time Spent Playing New Games On Steam Dropped For The Third Year In A Row - Kotaku",
+        "description": "A lot of players seem to be spending most of their time in games that are over 8 years old",
+        "source_link": "https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487"
       }
     ],
     "trending_movies": [
@@ -90,52 +97,52 @@
       },
       {
         "rank": 4,
-        "image": "https://image.tmdb.org/t/p/w200/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
-        "title": "Avengers: Doomsday World Premiere",
-        "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chr...",
-        "source_link": "https://www.themoviedb.org/movie/1870711"
-      },
-      {
-        "rank": 5,
-        "image": "https://image.tmdb.org/t/p/w200/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-        "title": "Give Me Some Sugah",
-        "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpec...",
-        "source_link": "https://www.themoviedb.org/movie/1559982"
-      },
-      {
-        "rank": 6,
-        "image": "https://image.tmdb.org/t/p/w200/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-        "title": "Paper Tiger",
-        "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of t...",
-        "source_link": "https://www.themoviedb.org/movie/1381273"
-      },
-      {
-        "rank": 7,
-        "image": "https://image.tmdb.org/t/p/w200/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
-        "title": "The Only Living Pickpocket in New York",
-        "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash hav...",
-        "source_link": "https://www.themoviedb.org/movie/1458099"
-      },
-      {
-        "rank": 8,
-        "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-        "title": "Spider-Man: Brand New Day",
-        "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
-        "source_link": "https://www.themoviedb.org/movie/969681"
-      },
-      {
-        "rank": 9,
         "image": "https://image.tmdb.org/t/p/w200/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
         "title": "Ramayana: Rise of a Legend",
         "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love...",
         "source_link": "https://www.themoviedb.org/movie/656908"
       },
       {
+        "rank": 5,
+        "image": "https://image.tmdb.org/t/p/w200/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
+        "title": "Avengers: Doomsday World Premiere",
+        "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chr...",
+        "source_link": "https://www.themoviedb.org/movie/1870711"
+      },
+      {
+        "rank": 6,
+        "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+        "title": "Spider-Man: Brand New Day",
+        "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
+        "source_link": "https://www.themoviedb.org/movie/969681"
+      },
+      {
+        "rank": 7,
+        "image": "https://image.tmdb.org/t/p/w200/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+        "title": "Give Me Some Sugah",
+        "description": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpec...",
+        "source_link": "https://www.themoviedb.org/movie/1559982"
+      },
+      {
+        "rank": 8,
+        "image": "https://image.tmdb.org/t/p/w200/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+        "title": "The Only Living Pickpocket in New York",
+        "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash hav...",
+        "source_link": "https://www.themoviedb.org/movie/1458099"
+      },
+      {
+        "rank": 9,
+        "image": "https://image.tmdb.org/t/p/w200/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+        "title": "Paper Tiger",
+        "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of t...",
+        "source_link": "https://www.themoviedb.org/movie/1381273"
+      },
+      {
         "rank": 10,
-        "image": "https://image.tmdb.org/t/p/w200/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-        "title": "Proxies",
-        "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder....",
-        "source_link": "https://www.themoviedb.org/movie/1623160"
+        "image": "https://image.tmdb.org/t/p/w200/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+        "title": "Chor Nikal Ke Bhaga 2",
+        "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown...",
+        "source_link": "https://www.themoviedb.org/movie/1417487"
       }
     ]
   }
