@@ -1,69 +1,76 @@
 {
-  "last_updated": "December 18, 2026, 18:35 UTC",
+  "last_updated": "December 18, 2026, 22:36 UTC",
   "categories": {
     "tech_news": [
       {
         "rank": 1,
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/assets_MS2055650_000001_261216_45GX950C_Key-Visual-ID-ce462727d38b-1152x648-1797533680.jpg",
+        "title": "LG announces \"AI sidekick\" software for its 2027 monitors - Ars Technica",
+        "description": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
+        "source_link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/"
+      },
+      {
+        "rank": 2,
+        "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Best-Steam-Deck-games-under-10-in-Steams-Winter-Sale.jpg",
+        "title": "Deal | Best Steam Deck games under $10 in Steam's Winter Sale - Notebookcheck",
+        "description": "The Winter Sale is now live on Steam, bringing discounts on thousands of games. We've selected a handful of Steam Deck-compatible titles that are worth picking up, and they're available for just under $10.",
+        "source_link": "https://www.notebookcheck.net/Best-Steam-Deck-games-under-10-in-Steam-s-Winter-Sale.1481920.0.html"
+      },
+      {
+        "rank": 3,
+        "image": "https://kotaku.com/app/uploads/2024/11/hbk29wjanytbaokwre7x-1200x675.jpg",
+        "title": "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us - Kotaku",
+        "description": "That's decidedly not rad",
+        "source_link": "https://kotaku.com/the-head-of-the-like-a-dragon-series-is-totally-cool-if-all-us-women-left-the-fandom-as-long-as-men-replaced-us-2001010367"
+      },
+      {
+        "rank": 4,
+        "image": "https://images.pushsquare.com/d10967d9ce9db/1280x720.jpg",
+        "title": "'We Don't Need to Push a Generational Transition': PS6 in 2027 Looking Unlikely, as Sony CEO Speaks - Push Square",
+        "description": "\"PS5 is doing very well\"",
+        "source_link": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks"
+      },
+      {
+        "rank": 5,
+        "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2024/08/Starfield-Shattered-Space-Hero-9e0b7ed5175e67a52190.jpg",
+        "title": "Six Bethesda DLC Packs Arrive for XBOX Game Pass - XBOX Wire",
+        "description": "This holiday season, Game Pass subscribers are getting a little something extra in their stockings. Starting today, a collection of Bethesda DLC is coming This holiday season, Game Pass subscribers are getting a little something extra in their stockings. Star\u2026",
+        "source_link": "https://news.xbox.com/en-us/2026/12/17/bethesda-dlc-xbox-game-pass/"
+      },
+      {
+        "rank": 6,
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246847846-1152x648.jpg",
+        "title": "Caution: That typeface could be hazardous to your driving - Ars Technica",
+        "description": "One ISO15008 typeface increased errors by 18 percent compared to another.",
+        "source_link": "https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/"
+      },
+      {
+        "rank": 7,
+        "image": "https://assets-prd.ignimgs.com/2026/12/16/clutch-tga-2-1797454496845.png?width=1280&format=jpg&auto=webp&quality=80",
+        "title": "Clutch Aims to Fuse Forza Horizon With Brad Pitt\u2019s F1 Movie \u2013 and It\u2019s Doing a Decent Job So Far | IGN Preview - IGN",
+        "description": "Clutch, if you haven\u2019t heard, is the first game from startup studio Maverick Games, started by former Forza Horizon game director Mike Brown. On the surface, it shares a number of similarities with the driving-game juggernaut he helped build at Microsoft: you\u2026",
+        "source_link": "https://www.ign.com/articles/clutch-is-an-interesting-blend-of-forza-horizon-need-for-speed-and-007-ign-preview"
+      },
+      {
+        "rank": 8,
+        "image": "https://cdn.videocardz.com/1/2026/12/GTA6-GTX-1060-HERO-2-1.webp",
+        "title": "GTA VI is now playable on PC with a 10-year-old GeForce GTX 1060 - VideoCardz.com",
+        "description": "AMD FSR 3 Frame Generation brought the displayed rate to 42 to 50 FPS. Futrix tested the game over open water at midday with a mix of Low and Medium settings.",
+        "source_link": "https://videocardz.com/newz/gta-vi-is-now-playable-on-pc-with-a-10-year-old-geforce-gtx-1060"
+      },
+      {
+        "rank": 9,
+        "image": "https://xboxwire.thesourcemediaassets.com/sites/2/2026/12/FY26-Social-FPD_12-17-2026_1920x1080-JPG-2d04a1a2b389bcdd1ddb.jpg",
+        "title": "Free Play Days \u2013 Call of Duty: Modern Warfare 4, NBA 2K27, Palworld, Mega Man Legacy Collection 2, and More - XBOX Wire",
+        "description": "Xbox Game Pass Ultimate, Premium, and Essential members can enjoy Subnautica this weekend, while Project Motor Racing, One Piece: Pirate Warriors 4, and Graveyard Keeper are free for all Xbox users. Discover how to participate, keep your progress, and take ad\u2026",
+        "source_link": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/"
+      },
+      {
+        "rank": 10,
         "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&strip=all&resize=1200,628",
         "title": "iOS 27.3 adds new Apple Photos feature that\u2019s an instant favorite - 9to5Mac",
         "description": "iOS 27.3 launched this week with many new features, including a powerful Apple Photos upgrade that's become an instant favorite for me.",
         "source_link": "https://9to5mac.com/2026/12/17/ios-27-3-adds-new-apple-photos-feature-thats-an-instant-favorite/"
-      },
-      {
-        "rank": 2,
-        "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iwEhGHXVRJco/v1/1200x800.jpg",
-        "title": "\u2018Witcher IV\u2019 Makers Say They\u2019re in Awe of \u2018GTA VI\u2019 - Bloomberg",
-        "description": "Top directors discuss their plans for the open-world fantasy game, how they plan to innovate from The Witcher III and GTA inspirations",
-        "source_link": "https://www.bloomberg.com/news/articles/2026-12-17/-witcher-iv-makers-say-they-re-in-awe-of-gta-vi"
-      },
-      {
-        "rank": 3,
-        "image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/OZR2ACBYA5DBFHOE7R7VHP42BE.jpg&w=1440",
-        "title": "Review | The best video games of 2026 - The Washington Post",
-        "description": "The strength of gaming this year went far beyond \u201cGrand Theft Auto VI.\u201d",
-        "source_link": "https://www.washingtonpost.com/entertainment/video-games/2026/12/17/best-video-games-2026/"
-      },
-      {
-        "rank": 4,
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ASUS_ROG_Xbox_Ally_New_Rust_Client-1152x648.jpg",
-        "title": "Hands-on with Microsoft\u2019s faster, lighter, Rust-based Xbox PC app - Ars Technica",
-        "description": "Microsoft\u2019s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.",
-        "source_link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/"
-      },
-      {
-        "rank": 5,
-        "image": "https://www.bleepstatic.com/content/hl-images/2026/11/12/Windows-11-blue.jpg",
-        "title": "Microsoft: Users may need to reinstall Windows to fix update failures - BleepingComputer",
-        "description": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update.",
-        "source_link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
-      },
-      {
-        "rank": 6,
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK093_Google_04.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "title": "Google is limiting Search results for users who aren\u2019t signed in - The Verge",
-        "description": "Google Search users can now only access the first three pages of results before being prompted to sign in to view additional pages.",
-        "source_link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in"
-      },
-      {
-        "rank": 7,
-        "image": "https://ychef.files.bbci.co.uk/624x351/p0ptk7bg.jpg",
-        "title": "The tech that can see through walls - using just a wi-fi router - BBC",
-        "description": "Artificial intelligence (AI) combined with the humble wi-fi router is helping scientists track people's movements through walls, while Lidar can act like a mirror to see round corners.",
-        "source_link": "https://www.bbc.com/future/article/20261215-the-ai-with-a-superpower-seeing-around-corners"
-      },
-      {
-        "rank": 8,
-        "image": null,
-        "title": "The biggest Galaxy S27 Ultra chip upgrade could be its biggest headache - PhoneArena",
-        "description": null,
-        "source_link": "https://www.phonearena.com/news/galaxy-s27-ultra-snapdragon-chip-details-leak_id185629"
-      },
-      {
-        "rank": 9,
-        "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Legion-7n-featured.jpg",
-        "title": "Leaked Lenovo Legion 7n Is Reportedly The Company\u2019s First NVIDIA RTX Spark-Based Gaming Laptop That Reuses Legion 7a 15 Design With 128 GB Unified Memory - Wccftech",
-        "description": "Leaked images reveal Lenovo Legion 7n, a white gaming laptop powered by NVIDIA RTX Spark, featuring a 20-core CPU and 6,144 CUDA cores.",
-        "source_link": "https://wccftech.com/leaked-lenovo-legion-7n-is-reportedly-the-companys-first-nvidia-rtx-spark-based-gaming-laptop/"
       }
     ],
     "trending_movies": [
@@ -90,17 +97,17 @@
       },
       {
         "rank": 4,
-        "image": "https://image.tmdb.org/t/p/w200/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-        "title": "Chor Nikal Ke Bhaga 2",
-        "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown...",
-        "source_link": "https://www.themoviedb.org/movie/1417487"
-      },
-      {
-        "rank": 5,
         "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
         "title": "Spider-Man: Brand New Day",
         "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
         "source_link": "https://www.themoviedb.org/movie/969681"
+      },
+      {
+        "rank": 5,
+        "image": "https://image.tmdb.org/t/p/w200/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+        "title": "Chor Nikal Ke Bhaga 2",
+        "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown...",
+        "source_link": "https://www.themoviedb.org/movie/1417487"
       },
       {
         "rank": 6,
@@ -111,31 +118,31 @@
       },
       {
         "rank": 7,
-        "image": "https://image.tmdb.org/t/p/w200/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-        "title": "Ramayana: Rise of a Legend",
-        "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love...",
-        "source_link": "https://www.themoviedb.org/movie/656908"
-      },
-      {
-        "rank": 8,
         "image": "https://image.tmdb.org/t/p/w200/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
         "title": "I Play Rocky",
         "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sel...",
         "source_link": "https://www.themoviedb.org/movie/1286656"
       },
       {
-        "rank": 9,
+        "rank": 8,
         "image": "https://image.tmdb.org/t/p/w200/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
         "title": "Paper Tiger",
         "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of t...",
         "source_link": "https://www.themoviedb.org/movie/1381273"
       },
       {
+        "rank": 9,
+        "image": "https://image.tmdb.org/t/p/w200/rbZHQQ0FBpBZjSLeyWpHnGaZGgb.jpg",
+        "title": "Crappy Birthday to You",
+        "description": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into...",
+        "source_link": "https://www.themoviedb.org/movie/1619544"
+      },
+      {
         "rank": 10,
-        "image": "https://image.tmdb.org/t/p/w200/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-        "title": "Bad Day",
-        "description": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter....",
-        "source_link": "https://www.themoviedb.org/movie/1515392"
+        "image": "https://image.tmdb.org/t/p/w200/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+        "title": "Ramayana: Rise of a Legend",
+        "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love...",
+        "source_link": "https://www.themoviedb.org/movie/656908"
       }
     ]
   }
