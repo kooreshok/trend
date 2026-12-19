@@ -1,76 +1,62 @@
 {
-  "last_updated": "December 19, 2026, 13:47 UTC",
+  "last_updated": "December 19, 2026, 18:01 UTC",
   "categories": {
     "tech_news": [
       {
         "rank": 1,
+        "image": "https://assets.warhammer-community.com/articles/0-2026/december/wc-14-12/ast2_charart5-dec18-2-share-etkwfmbl1v.jpg",
+        "title": "Astartes II \u2013 Meet the Squad: Day 5 - Warhammer Community",
+        "description": "Get to know the unit from the Warhammer 40,000 animation.",
+        "source_link": "https://www.warhammer-community.com/articles/kbzpi7yr/astartes-ii-meet-the-squad-day-5"
+      },
+      {
+        "rank": 2,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&strip=all&crop=0%2C4.3150736704869%2C100%2C78.504944735311&w=1200",
+        "title": "The Snap Specs are a disaster - The Verge",
+        "description": "Snap\u2019s Specs are an ambitious set of smart glasses, using augmented reality displays. But their screen, battery, and user experience just don\u2019t work very well.",
+        "source_link": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses"
+      },
+      {
+        "rank": 3,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+        "title": "The first live-action Zelda movie footage is coming next week - The Verge",
+        "description": "Nintendo is holding a Direct presentation on December 22nd that will focus on the live-action Legend of Zelda movie.",
+        "source_link": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date"
+      },
+      {
+        "rank": 4,
+        "image": "https://kotaku.com/app/uploads/2025/06/bfb725166a99ccabb7cd25ed810a4e8e-1200x675.jpg",
+        "title": "007: First Light 2 Is Officially In Development As James Bond Sequel Gets Greenlit - Kotaku",
+        "description": "The Hitman developer isn't done with the spy series yet",
+        "source_link": "https://kotaku.com/007-first-light-2-is-officially-in-development-as-amazon-and-io-interactive-reveal-james-bond-sequel-2001010721"
+      },
+      {
+        "rank": 5,
+        "image": "https://i.pcmag.com/imagery/articles/06ll9WWg5xwRYG2dsvNrbOa-1.fit_lim.size_1200x630.v1797456298.png",
+        "title": "Sam Altman Says Skydive Is the Next iPhone. I Tried It, and It's More Like the iPhone Duo - PCMag",
+        "description": "At $100+ a month for five hours a week, OpenAI's voice-controlled AI trips over the same problems that have held agents back for years.",
+        "source_link": "https://www.pcmag.com/news/sam-altman-says-skydive-is-the-next-iphone-i-tried-it-and-its-more-like"
+      },
+      {
+        "rank": 6,
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/03/google-pixel-10a-berry-2.jpg?quality=82&strip=all&resize=1200,628",
+        "title": "Pixel 11a may have just been leaked by an Australian electronics store - 9to5Google",
+        "description": "An Australian electronics store's phone comparison display curiously has a Pixel 11a on it, and it seems to match up with previous leaks.",
+        "source_link": "http://9to5google.com/2026/12/18/pixel-11a-may-have-just-been-leaked-by-an-australian-electronics-store/"
+      },
+      {
+        "rank": 7,
+        "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/Windows-11-Updates-Failed-Feature.jpg",
+        "title": "Microsoft Says Some Windows 11 Users May Have To Reinstall The Operating System Just To Get Security Updates Working Again - Wccftech",
+        "description": "Microsoft warns that some Windows 11 users may need to reinstall their operating system to fix December 2026 security update installation failures.",
+        "source_link": "https://wccftech.com/microsoft-says-some-windows-11-users-may-have-to-reinstall-the-operating-system-just-to-get-security-updates-working-again/"
+      },
+      {
+        "rank": 8,
         "image": "https://image.cnbcfm.com/api/v1/image/108573261-1797520393806-David__Grad_012b.jpg?v=1797520510&w=1920&h=1080",
         "title": "The Path: How David Fajgenbaum saved his own life from a rare disease - CNBC",
         "description": "David Fajgenbaum joins Becky Quick on The Path to discuss how he found a treatment for his rare disease, and how AI is finding new uses for existing drugs.",
         "source_link": "https://www.cnbc.com/2026/12/18/the-path-how-david-fajgenbaum-saved-his-own-life-from-castleman.html"
-      },
-      {
-        "rank": 2,
-        "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/12/google-search-sign-in-to-continue.jpg?w=1600&h=900&fit=crop",
-        "title": "Google is ending unrestricted anonymous search after decades - Android Police",
-        "description": "Page 4 now needs a Google account, even in Incognito",
-        "source_link": "https://www.androidpolice.com/google-is-ending-unrestricted-anonymous-search-after-decades/"
-      },
-      {
-        "rank": 3,
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-apple-watch-app-dots.webp?resize=1200,628",
-        "title": "ChatGPT for Apple Watch lets you call or message your Dot - 9to5Mac",
-        "description": "ChatGPT for Apple Watch lets you call or message your Dot from your watch face. OpenAI also added a Mac menu bar shortcut.",
-        "source_link": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/"
-      },
-      {
-        "rank": 4,
-        "image": "https://images.nintendolife.com/517c7c77a0e29/1280x720.jpg",
-        "title": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice - Nintendo Life",
-        "description": "\"Earlier key art was used as a placeholder\"",
-        "source_link": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice"
-      },
-      {
-        "rank": 5,
-        "image": "https://pokemongohub.net/wp-content/uploads/2026/11/gigantamax-inteleon.jpg",
-        "title": "Gigantamax Inteleon Special Max Battle Event - Pok\u00e9mon GO Hub",
-        "description": "To compensate for the technical issues that occurred during the original event, Scopely is holding a special Gigantamax Inteleon Max Battle makeup event for affected Trainers on Sunday, January 17, 2027 in the GMT+8 through GMT+14 time zones only.\u00a0 Original t\u2026",
-        "source_link": "https://pokemongohub.net/post/event/gigantamax-inteleon-special-max-battle-event/"
-      },
-      {
-        "rank": 6,
-        "image": "https://kotaku.com/app/uploads/2026/12/steam26-wintsale.jpg",
-        "title": "The Best $20 Or Less Games In The Steam Winter Sale 2026 - Kotaku",
-        "description": "You don't have to spend much on Steam to play games like Halo, Witcher 3, Mass Effect, Esoteric Ebb, Blue Prince, and GTA",
-        "source_link": "https://kotaku.com/steams-big-holiday-winter-sale-features-a-ton-of-great-games-under-20-2001010420"
-      },
-      {
-        "rank": 7,
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-dslr-camera-location-.jpg",
-        "title": "How To Unlock The DSLR Camera In GTA 6 - GameSpot",
-        "description": "Those tourists are ready to strike a pose, and you're also ready to steal their cameras in Grand Theft Auto 6.",
-        "source_link": "https://www.gamespot.com/articles/gta-6-dslr-camera-secret-hidden-device/"
-      },
-      {
-        "rank": 8,
-        "image": "https://www.androidauthority.com/wp-content/uploads/2026/08/Pixel-11-HiLight-Studio-Rainbow-3-scaled.jpg",
-        "title": "Android 18 Beta 2 prepares new Pixel HiLight functionality, tools for forgotten PINs, and more - Android Authority",
-        "description": "We're digging into today's Android 18 Beta 2 release and uncovering all the in-development features Google is building.",
-        "source_link": "https://www.androidauthority.com/android-18-beta-2-whats-new-3747950/"
-      },
-      {
-        "rank": 9,
-        "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/17/b807c1e9/Yokoyama.jpg.webp",
-        "title": "RGG Studio Head Says It Would Be Fine If Female Fans Were Replaced By Male Fans - Game Informer",
-        "description": "Ahead of the launch of RGG Studio's highly anticipated game Stranger Than Heaven, the head of the Yakuza developer is under fire for his stance on creating for female fans. - Game Informer",
-        "source_link": "https://gameinformer.com/2026/12/17/rgg-studio-head-says-it-would-be-fine-if-female-fans-were-replaced-by-male-fans"
-      },
-      {
-        "rank": 10,
-        "image": "https://s.hdnux.com/photos/01/65/37/41/30799944/3/rawImage.jpg",
-        "title": "New Super Goodwill coming to Bay Area after record-breaking grand opening - SFGATE",
-        "description": "A new Super Goodwill is coming to the Bay Area \u2014 the third so far in the region since the thrift store empire announced plans to undergo a major expansion.",
-        "source_link": "https://www.sfgate.com/local/article/new-goodwill-bay-area-22586723.php"
       }
     ],
     "trending_movies": [
@@ -97,52 +83,52 @@
       },
       {
         "rank": 4,
-        "image": "https://image.tmdb.org/t/p/w200/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
-        "title": "Crappy Birthday to You",
-        "description": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into...",
-        "source_link": "https://www.themoviedb.org/movie/1619544"
-      },
-      {
-        "rank": 5,
         "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
         "title": "Spider-Man: Brand New Day",
         "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
         "source_link": "https://www.themoviedb.org/movie/969681"
       },
       {
-        "rank": 6,
-        "image": "https://image.tmdb.org/t/p/w200/fayItKZbAVYe5hU0K3nza6RcKHO.jpg",
-        "title": "Avengers: Doomsday World Premiere",
-        "description": "Heroes from three distinct universes collide at the World Premiere of Marvel Studios' \"Avengers: Doomsday\" in Los Angeles. Join Robert Downey Jr., Chr...",
-        "source_link": "https://www.themoviedb.org/movie/1870711"
+        "rank": 5,
+        "image": "https://image.tmdb.org/t/p/w200/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
+        "title": "Crappy Birthday to You",
+        "description": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into...",
+        "source_link": "https://www.themoviedb.org/movie/1619544"
       },
       {
-        "rank": 7,
+        "rank": 6,
         "image": "https://image.tmdb.org/t/p/w200/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
         "title": "I Play Rocky",
         "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sel...",
         "source_link": "https://www.themoviedb.org/movie/1286656"
       },
       {
+        "rank": 7,
+        "image": "https://image.tmdb.org/t/p/w200/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+        "title": "Paper Tiger",
+        "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of t...",
+        "source_link": "https://www.themoviedb.org/movie/1381273"
+      },
+      {
         "rank": 8,
-        "image": "https://image.tmdb.org/t/p/w200/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-        "title": "Killing Castro",
-        "description": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his int...",
-        "source_link": "https://www.themoviedb.org/movie/1213643"
+        "image": "https://image.tmdb.org/t/p/w200/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+        "title": "The Odyssey",
+        "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to c...",
+        "source_link": "https://www.themoviedb.org/movie/1368337"
       },
       {
         "rank": 9,
+        "image": "https://image.tmdb.org/t/p/w200/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
+        "title": "Ramayana: Rise of a Legend",
+        "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love...",
+        "source_link": "https://www.themoviedb.org/movie/656908"
+      },
+      {
+        "rank": 10,
         "image": "https://image.tmdb.org/t/p/w200/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
         "title": "Chor Nikal Ke Bhaga 2",
         "description": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown...",
         "source_link": "https://www.themoviedb.org/movie/1417487"
-      },
-      {
-        "rank": 10,
-        "image": "https://image.tmdb.org/t/p/w200/vJk2TW1QZAmBiD7oj9ZF9EPTYY1.jpg",
-        "title": "Runner",
-        "description": "A former soldier is thrown into a brutal race against time when a critical medical delivery makes him and his unlikely partner the targets of a ruthle...",
-        "source_link": "https://www.themoviedb.org/movie/1377237"
       }
     ]
   }
