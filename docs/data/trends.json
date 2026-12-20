@@ -1,69 +1,76 @@
 {
-  "last_updated": "December 20, 2026, 11:32 UTC",
+  "last_updated": "December 20, 2026, 16:44 UTC",
   "categories": {
     "tech_news": [
       {
         "rank": 1,
+        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/1-Bionic-arm-lets-man-feel-his-wifes-hand-1.jpg",
+        "title": "Star Wars-inspired 'LUKE Arm' with nerve interface lets amputee feel his wife's hand - Fox News",
+        "description": "Avi Davidson can feel his wife's hand through a Star Wars-inspired bionic arm in a University of Utah trial, sensing pressure while holding a strawberry.",
+        "source_link": "https://www.foxnews.com/tech/star-wars-inspired-luke-arm-nerve-interface-lets-amputee-feel-wifes-hand"
+      },
+      {
+        "rank": 2,
         "image": "https://image.cnbcfm.com/api/v1/image/108556547-1795190092364-gettyimages-2305402107-GTA_VI_RELEASE.jpeg?v=1795190131&w=1920&h=1080",
         "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI - CNBC",
         "description": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
         "source_link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
       },
       {
-        "rank": 2,
+        "rank": 3,
+        "image": "https://images.nintendolife.com/1f45c53d85278/1280x720.jpg",
+        "title": "PSA: Call Of Duty: Modern Warfare 4 Free Trial Now Live On Switch 2 - Nintendo Life",
+        "description": "Try campaign, multiplayer and DMZ",
+        "source_link": "https://www.nintendolife.com/news/2026/12/psa-call-of-duty-modern-warfare-4-free-trial-now-live-on-switch-2"
+      },
+      {
+        "rank": 4,
         "image": "https://lh3.googleusercontent.com/NCL1kW8htN12kfIOm8fpyJZVWEaScVG1eYlWZa9JIjGvZ2M1a51980HGsodYGV6B3jy7BW-wzrqBnYy4b4WTrnDJ7ZFvqxEqgtZkXCjK3fQ",
         "title": "Type: Null and Silvally arrive in Pok\u00e9mon GO during Pok\u00e9mon GO Tour: Alola! - Pok\u00e9mon GO",
         "description": null,
         "source_link": "https://pokemongo.com/news/type-null-and-silvally"
       },
       {
-        "rank": 3,
+        "rank": 5,
         "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
         "title": "Linux app support fixes one of the Googlebooks\u2019 biggest problems - The Verge",
         "description": "Apps Lab fixes a couple of the biggest issues with the Googlebooks, including allowing you to run the full desktop version of Chrome.",
         "source_link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
       },
       {
-        "rank": 4,
+        "rank": 6,
+        "image": null,
+        "title": "10 tech gifts for people who already have everything - NJ.com",
+        "description": null,
+        "source_link": "https://www.nj.com/shopping-deals/2026/12/10-tech-gifts-that-will-keep-you-entertained-for-hours.html"
+      },
+      {
+        "rank": 7,
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+        "title": "ChatGPT\u2019s Skydive voice control is now on Windows - The Verge",
+        "description": "OpenAI\u2019s Skydive voice control mode for computers is out on Windows after initially launching on macOS. Some ChatGPT plans are also getting access to Skydive for a limited time.",
+        "source_link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      },
+      {
+        "rank": 8,
         "image": "https://kotaku.com/app/uploads/2026/08/large.jpg",
         "title": "GTA 6\u2032 s Rubber-Banding Problem Has Ruined Racing For Me - Kotaku",
         "description": "Rockstar auto-know better, but GTA 6\u2019s races suck",
         "source_link": "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852"
       },
       {
-        "rank": 5,
+        "rank": 9,
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+        "title": "PBS station learned \u201cimportant lessons\u201d after losing access to 50TB of data - Ars Technica",
+        "description": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+        "source_link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
+      },
+      {
+        "rank": 10,
         "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
         "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension - TechCrunch",
         "description": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
         "source_link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
-      },
-      {
-        "rank": 6,
-        "image": "https://gizmodo.com/app/uploads/2026/12/DigitalScream2-1200x675.jpg",
-        "title": "OpenAI\u2019s Latest Model Sees the World Around You, Screams - Gizmodo",
-        "description": "The company is still trying to figure out the reason behind the \u201cstatistically significant\u201d uptick in \u201cviolative gore responses.\u201d",
-        "source_link": "https://gizmodo.com/openais-latest-model-sees-the-world-around-you-screams-2000854420"
-      },
-      {
-        "rank": 7,
-        "image": "https://electrek.co/wp-content/uploads/sites/3/2026/12/BMW-230i-discontinued.jpeg?quality=82&strip=all&resize=1200,628",
-        "title": "BMW drops another gas car as its Neue Klasse EVs roll out - Electrek",
-        "description": "BMW is making more changes to its lineup as it prepares for a new generation of vehicles, with another gas-powered...",
-        "source_link": "http://electrek.co/2026/12/18/bmw-drops-another-gas-car-neue-klasse-evs-roll-out/"
-      },
-      {
-        "rank": 8,
-        "image": "https://lh3.googleusercontent.com/NWr8Iy0Oru3Vh0DSN--snAKL3_rCS5OV15g81-kQk-W2OJeFroCvyXLW78-HHgcmSVj0wavnVqtofEw-6rQoxfyPjY43IZLg32m6g8_1PA",
-        "title": "Gather your crew for Wishiwashi\u2019s debut during the Gone Fishing event! - Pok\u00e9mon GO",
-        "description": null,
-        "source_link": "https://pokemongo.com/news/gone-fishing-2027"
-      },
-      {
-        "rank": 9,
-        "image": "https://media.barchart.com/contributors-admin/common-images/images/Tech%20(Ecommerce%2C%20Social%20Media%2C%20etc.)/Alphabet%20Inc_%20and%20Google%20logos%20by%20IgorGolovinov%20via%20Shutterstock.jpg",
-        "title": "Alphabet Stock: Google\u2019s Powerful New Gemini AI Agent Could Unlock Billions in Revenue - Barchart.com",
-        "description": "Google is turning Gemini into an AI agent that can manage everyday tasks, potentially giving Alphabet a new way to monetize its vast consumer ecosystem.",
-        "source_link": "https://www.barchart.com/story/news/9355690/alphabet-stock-googles-powerful-new-gemini-ai-agent-could-unlock-billions-in-revenue"
       }
     ],
     "trending_movies": [
@@ -90,52 +97,52 @@
       },
       {
         "rank": 4,
-        "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-        "title": "Spider-Man: Brand New Day",
-        "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
-        "source_link": "https://www.themoviedb.org/movie/969681"
-      },
-      {
-        "rank": 5,
         "image": "https://image.tmdb.org/t/p/w200/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
         "title": "The Cat in the Hat",
         "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundari...",
         "source_link": "https://www.themoviedb.org/movie/1117898"
       },
       {
+        "rank": 5,
+        "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+        "title": "Spider-Man: Brand New Day",
+        "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
+        "source_link": "https://www.themoviedb.org/movie/969681"
+      },
+      {
         "rank": 6,
-        "image": "https://image.tmdb.org/t/p/w200/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
-        "title": "I Play Rocky",
-        "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sel...",
-        "source_link": "https://www.themoviedb.org/movie/1286656"
-      },
-      {
-        "rank": 7,
-        "image": "https://image.tmdb.org/t/p/w200/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
-        "title": "Crappy Birthday to You",
-        "description": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into...",
-        "source_link": "https://www.themoviedb.org/movie/1619544"
-      },
-      {
-        "rank": 8,
-        "image": "https://image.tmdb.org/t/p/w200/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-        "title": "Proxies",
-        "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder....",
-        "source_link": "https://www.themoviedb.org/movie/1623160"
-      },
-      {
-        "rank": 9,
         "image": "https://image.tmdb.org/t/p/w200/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
         "title": "The Odyssey",
         "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to c...",
         "source_link": "https://www.themoviedb.org/movie/1368337"
       },
       {
-        "rank": 10,
+        "rank": 7,
         "image": "https://image.tmdb.org/t/p/w200/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
         "title": "Ramayana: Rise of a Legend",
         "description": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love...",
         "source_link": "https://www.themoviedb.org/movie/656908"
+      },
+      {
+        "rank": 8,
+        "image": "https://image.tmdb.org/t/p/w200/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+        "title": "I Play Rocky",
+        "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sel...",
+        "source_link": "https://www.themoviedb.org/movie/1286656"
+      },
+      {
+        "rank": 9,
+        "image": "https://image.tmdb.org/t/p/w200/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+        "title": "Proxies",
+        "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder....",
+        "source_link": "https://www.themoviedb.org/movie/1623160"
+      },
+      {
+        "rank": 10,
+        "image": "https://image.tmdb.org/t/p/w200/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
+        "title": "Crappy Birthday to You",
+        "description": "A husband tries to salvage his marriage with a special birthday celebration for his wife. However, what begins as a perfect evening soon descends into...",
+        "source_link": "https://www.themoviedb.org/movie/1619544"
       }
     ]
   }
