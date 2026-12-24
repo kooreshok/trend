@@ -1,62 +1,69 @@
 {
-  "last_updated": "December 24, 2026, 01:06 UTC",
+  "last_updated": "December 24, 2026, 08:13 UTC",
   "categories": {
     "tech_news": [
       {
         "rank": 1,
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg",
-        "title": "Dirty Wrap is the latest in a string of Linux kernel vulnerabilities - Ars Technica",
-        "description": "The privilege escalation flaw dates back to December 2018.",
-        "source_link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/"
+        "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Steelslayer-Ann_12-23-26.jpg",
+        "title": "Hollow Knight: Silksong free expansion \u2018Steelslayer\u2019 announced - Gematsu",
+        "description": "Team Cherry has announced Hollow Knight: Silksong free expansion \u201cSteelslayer.\u201d It will launch in 2027.",
+        "source_link": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced"
       },
       {
         "rank": 2,
+        "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Sonic-Racing-Evangelion_12-22-26.jpg",
+        "title": "Sonic Racing: CrossWorlds DLC \u2018EVANGELION Pack\u2019 launches January 13, 2027 - Gematsu",
+        "description": "Sonic Racing: CrossWorlds downloadable content \u201cEVANGELION\u00a0Pack\u201d will launch on January 13, 2027, SEGA announced. It will also be available as part of the $29.99 Season Pass Two.",
+        "source_link": "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027"
+      },
+      {
+        "rank": 3,
+        "image": "https://cdn.mos.cms.futurecdn.net/BMnB7YBg5GGG7phGyXkC5a-2560-80.jpg",
+        "title": "The 6 things we want most from GTA 6 Online - PC Gamer",
+        "description": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
+        "source_link": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/"
+      },
+      {
+        "rank": 4,
+        "image": "https://techcrunch.com/wp-content/uploads/2026/12/00_08_NYC_Subway_TwoSheet_Walking_Silhouett.webp?w=1000",
+        "title": "Friend\u2019s AI pendant now does errands \u2014 for a whopping $999 a month - TechCrunch",
+        "description": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+        "source_link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      },
+      {
+        "rank": 5,
+        "image": "https://assets-prd.ignimgs.com/2026/12/22/gta-6-jason-gun-1797959430619.jpg?width=1280&format=jpg&auto=webp&quality=80",
+        "title": "Rockstar Reveals Why [SPOILER] Was a Perfect Character to Bring Back in GTA 6 - IGN",
+        "description": "Rockstar Games has shed some light on its decision to bring back a key legacy character in GTA 6.",
+        "source_link": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story"
+      },
+      {
+        "rank": 6,
         "image": "https://substackcdn.com/image/fetch/$s_!1ROV!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05afc5f7-1410-4488-a6e2-aa0c5c18ede8_1920x1080.jpeg",
         "title": "Saber\u2019s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more - Game File | Stephen Totilo",
         "description": "We even briefly discussed the future of SnowRunner.",
         "source_link": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok"
       },
       {
-        "rank": 3,
+        "rank": 7,
         "image": "https://images.nintendolife.com/aa4bfdf59ce96/1280x720.jpg",
         "title": "60+ Of The Best Switch 1 & 2 Games Discounted In Nintendo's 'Play The Hits' Sale (North America) - Nintendo Life",
         "description": "Every game we scored 9/10 or higher",
         "source_link": "https://www.nintendolife.com/guides/60plus-of-the-best-switch-1-and-2-games-discounted-in-nintendos-play-the-hits-sale-north-america"
       },
       {
-        "rank": 4,
+        "rank": 8,
         "image": null,
         "title": "Microsoft Resolves Xbox Outage, Citing Server Issue - WSJ",
         "description": null,
         "source_link": "https://www.wsj.com/tech/microsoft-says-xbox-outage-taking-longer-than-expected-to-resolve-a1a201e8"
       },
       {
-        "rank": 5,
+        "rank": 9,
         "image": null,
         "title": "\u2018GTA 6\u2019 Expansion Rumors Heat Up as Rockstar Reveals Plans for Its Massive Map - Complex",
         "description": null,
         "source_link": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/gta-6-expansion-possibility"
-      },
-      {
-        "rank": 6,
-        "image": "https://media.giantbomb.com/media--file--ac-12-10-2026.png",
-        "title": "Adam Cole's Top 10 Games of 2026 - Giant Bomb",
-        "description": "Adam Cole's Top 10 Games of 2026 - A guest list for GiantBomb.com's 2026 Game of the Year extravaganza.",
-        "source_link": "https://giantbomb.com/articles/adam-coles-top-10-games-of-2026"
-      },
-      {
-        "rank": 7,
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&strip=all&resize=1200,628",
-        "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more - 9to5Mac",
-        "description": "Apple has just released a revision to iOS 27.4 beta 1 and a variety of related updates. Here's what we know so far.",
-        "source_link": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/"
-      },
-      {
-        "rank": 8,
-        "image": "https://static.gameinformer.com/sites/default/files/styles/og_image/public/2026/12/21/4912c751/zss_323e0e044011c4769a6e69c2c047530391f4a0c6.1920x1080.jpg.webp",
-        "title": "You Probably Can't Marry Everyone In Fable (But You Can Try) - Game Informer",
-        "description": "We spoke with the team at Playground Games about romance in Fable, who you can marry, and how many kids you can have. - Game Informer",
-        "source_link": "https://gameinformer.com/exclusive/2026/12/21/you-probably-cant-marry-everyone-in-fable-but-you-can-try"
       }
     ],
     "trending_movies": [
@@ -83,52 +90,52 @@
       },
       {
         "rank": 4,
-        "image": "https://image.tmdb.org/t/p/w200/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-        "title": "Ray Gunn",
-        "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a mu...",
-        "source_link": "https://www.themoviedb.org/movie/940009"
-      },
-      {
-        "rank": 5,
-        "image": "https://image.tmdb.org/t/p/w200/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-        "title": "Club Kid",
-        "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had....",
-        "source_link": "https://www.themoviedb.org/movie/1585239"
-      },
-      {
-        "rank": 6,
-        "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-        "title": "Spider-Man: Brand New Day",
-        "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
-        "source_link": "https://www.themoviedb.org/movie/969681"
-      },
-      {
-        "rank": 7,
         "image": "https://image.tmdb.org/t/p/w200/ugJoeuCPhOXZaRhsgqv7bsUSuCx.jpg",
         "title": "Revenge",
         "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance....",
         "source_link": "https://www.themoviedb.org/movie/1620334"
       },
       {
-        "rank": 8,
+        "rank": 5,
         "image": "https://image.tmdb.org/t/p/w200/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
         "title": "The Odyssey",
         "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to c...",
         "source_link": "https://www.themoviedb.org/movie/1368337"
       },
       {
-        "rank": 9,
-        "image": "https://image.tmdb.org/t/p/w200/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg",
-        "title": "The Legend of Zelda",
-        "description": "A live-action adaptation of Nintendo's Legend of Zelda video game series....",
-        "source_link": "https://www.themoviedb.org/movie/1177369"
+        "rank": 6,
+        "image": "https://image.tmdb.org/t/p/w200/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+        "title": "Ray Gunn",
+        "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a mu...",
+        "source_link": "https://www.themoviedb.org/movie/940009"
       },
       {
-        "rank": 10,
+        "rank": 7,
+        "image": "https://image.tmdb.org/t/p/w200/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+        "title": "Club Kid",
+        "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had....",
+        "source_link": "https://www.themoviedb.org/movie/1585239"
+      },
+      {
+        "rank": 8,
+        "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+        "title": "Spider-Man: Brand New Day",
+        "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
+        "source_link": "https://www.themoviedb.org/movie/969681"
+      },
+      {
+        "rank": 9,
         "image": "https://image.tmdb.org/t/p/w200/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
         "title": "The Cat in the Hat",
         "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundari...",
         "source_link": "https://www.themoviedb.org/movie/1117898"
+      },
+      {
+        "rank": 10,
+        "image": "https://image.tmdb.org/t/p/w200/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+        "title": "The Angry Birds Movie 3",
+        "description": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world....",
+        "source_link": "https://www.themoviedb.org/movie/1300926"
       }
     ]
   }
