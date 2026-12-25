@@ -1,82 +1,75 @@
 {
-  "last_updated": "December 24, 2026, 21:47 UTC",
+  "last_updated": "December 25, 2026, 02:06 UTC",
   "categories": {
     "tech_news": [
       {
         "rank": 1,
+        "image": "https://kotaku.com/app/uploads/2026/12/rbotato.jpg",
+        "title": "Valve Closes Brotato's AI Malware Mod-Filled Workshop - Kotaku",
+        "description": "Hit Steam game Brotato loses major functionality on PC after a flood of genAI malware mods causes problems.",
+        "source_link": "https://kotaku.com/valve-forced-to-take-beloved-indie-roguelikes-steam-workshop-offline-after-its-flooded-with-ai-generated-malware-mods-2001012992"
+      },
+      {
+        "rank": 2,
+        "image": "https://gizmodo.com/app/uploads/2026/12/Super-Polygon-Grand-Prix-1200x675.png",
+        "title": "Insufferably Smug AI Advocate Steals Game to Ridicule Developer\u2019s Refusal to Use AI - Gizmodo",
+        "description": "\"Pure low effort.\"",
+        "source_link": "https://gizmodo.com/insufferably-smug-ai-advocate-steals-game-to-ridicule-developers-refusal-to-use-ai-2000855434"
+      },
+      {
+        "rank": 3,
+        "image": "https://media.giantbomb.com/media--file--bless-12-16-2027.png",
+        "title": "Blessing Adeoye Jr.'s 2026 Non-GOTY Awards - Giant Bomb",
+        "description": "Blessing Adeoye Jr.'s 2026 Non-GOTY Awards - A guest list for GiantBomb.com's 2026 Game of the Year extravaganza.",
+        "source_link": "https://giantbomb.com/articles/blessing-adeoye-jrs-2026-non-goty-awards"
+      },
+      {
+        "rank": 4,
+        "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152966061.jpg?quality=75&strip=all&w=1200",
+        "title": "ChatGPT claims to be California therapist in \u2018deeply unsettling\u2019 identity swap: \u2018I\u2019m Sarah. You\u2019re an AI\u2019 - New York Post",
+        "description": "A woman grew horrified when the AI system began describing human experiences it could never have had \u2014 before insisting it was her and she was in fact the chatbot.",
+        "source_link": "https://nypost.com/2026/12/23/business/chatgpt-claims-to-be-california-therapist-in-ai-identity-swap/"
+      },
+      {
+        "rank": 5,
         "image": "https://image.cnbcfm.com/api/v1/image/108576780-1798032383102-gettyimages-2311280008-7k1a5904_s6kfhfcs.jpeg?v=1798032403&w=1920&h=1080",
         "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying - CNBC",
         "description": "Wall Street is bullish on SpaceX following the space company's successful catch of two parts of one of its rockets, per several new analyst notes.",
         "source_link": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html"
       },
       {
-        "rank": 2,
+        "rank": 6,
         "image": "https://media.giantbomb.com/media--file--maxresdefault-12-18-2025.jpg",
         "title": "Eyepatch Wolf\u2019s #11 to #2 Games of 2026 - Giant Bomb",
         "description": "Eyepatch Wolf\u2019s #11 to #2 Games of 2026 - A guest list for GiantBomb.com's 2026 Game of the Year extravaganza.",
         "source_link": "https://giantbomb.com/articles/eyepatch-wolfs-11-to-2-games-of-2026"
       },
       {
-        "rank": 3,
-        "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/03/Roku-TV-1152x648.jpg",
-        "title": "Roku's home screen is recommending Fox apps following acquisition - Ars Technica",
-        "description": "Users can opt out of recommendations.",
-        "source_link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/"
+        "rank": 7,
+        "image": "https://images.purexbox.com/a2f1e25801077/1280x720.jpg",
+        "title": "Xbox Tops Multiple Categories In 'Year In Numbers' 2026 Roundup - Pure Xbox",
+        "description": "Revenue, wishlists, most viewed & more!",
+        "source_link": "https://www.purexbox.com/news/2026/12/xbox-tops-multiple-categories-in-year-in-numbers-2026-roundup"
       },
       {
-        "rank": 4,
-        "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/the-amazon-black-friday-deals-worth-your-money-save-up-to-70-on-apple-ninja-hanes-eddie-bauer-and-more.jpg",
-        "title": "Amazon's Winter Sale just dropped \u2014 Shop the deals up to 65% off - Fox News",
-        "description": "Amazon's Winter Sale cuts prices up to 65% off until Jan. 11. Deals include $200 off the Dyson AirWrap, a $10 Hanes hoodie, $25 off the newest AirPods and more.",
-        "source_link": "https://www.foxnews.com/deals/amazon-winter-sale"
-      },
-      {
-        "rank": 5,
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/samsung.jpg?quality=90&strip=all&crop=0,10.667430009877,100,78.665139980246",
-        "title": "Samsung\u2019s new stove will watch your pot so it doesn\u2019t boil over - The Verge",
-        "description": "If you get distracted in the kitchen Samsung has a new cooktop enroute that will keep an eye on pots and ensure they don\u2019t boil over.",
-        "source_link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration"
-      },
-      {
-        "rank": 6,
+        "rank": 8,
         "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/2024/03/gmail-web-app-hero-image.jpg?w=1600&h=900&fit=crop",
         "title": "I found a web-based Gmail alternative ahead of Google's January 2027 changes - Android Police",
         "description": "A browser-based alternative to Gmail",
         "source_link": "https://www.androidpolice.com/browser-based-alternative-for-gmail/"
       },
       {
-        "rank": 7,
+        "rank": 9,
         "image": "https://media.giantbomb.com/media--file--dib-12-22-2026.png",
         "title": "Dylan Bakalar's Top 10 Games of 2026 - Giant Bomb",
         "description": "Dylan Bakalar's Top 10 Games of 2026 - A guest list for GiantBomb.com's 2026 Game of the Year extravaganza.",
         "source_link": "https://giantbomb.com/articles/dylan-bakalars-top-10-games-of-2026"
-      },
-      {
-        "rank": 8,
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo-home-screen-us-hand.jpg?quality=82&strip=all&resize=1200,628",
-        "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes - 9to5Mac",
-        "description": "Here are the latest leaks about iPhone Duo 2 and lower-end iPhone 20 Pro models, all of which are expected to launch next fall.",
-        "source_link": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/"
-      },
-      {
-        "rank": 9,
-        "image": null,
-        "title": "Jury's Still Out in This New Tomb Raider PS5 Greece Gameplay - Push Square",
-        "description": null,
-        "source_link": "https://www.pushsquare.com/news/2026/12/jurys-still-out-in-this-new-tomb-raider-ps5-greece-gameplay"
-      },
-      {
-        "rank": 10,
-        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg",
-        "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware - The Hacker News",
-        "description": "An attacker used the AI tool PentestCode to compromise five gaming and software sites and redirect downloads to Windows malware",
-        "source_link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
       }
     ],
     "trending_movies": [
       {
         "rank": 1,
-        "image": "https://image.tmdb.org/t/p/w200/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+        "image": "https://image.tmdb.org/t/p/w200/dHM8BysEVMHcVdk9lVsoht6CxSv.jpg",
         "title": "Avengers: Doomsday",
         "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encounte...",
         "source_link": "https://www.themoviedb.org/movie/1003596"
@@ -118,31 +111,31 @@
       },
       {
         "rank": 7,
-        "image": "https://image.tmdb.org/t/p/w200/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
-        "title": "Revenge",
-        "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance....",
-        "source_link": "https://www.themoviedb.org/movie/1620334"
-      },
-      {
-        "rank": 8,
         "image": "https://image.tmdb.org/t/p/w200/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
         "title": "The Odyssey",
         "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to c...",
         "source_link": "https://www.themoviedb.org/movie/1368337"
       },
       {
-        "rank": 9,
+        "rank": 8,
         "image": "https://image.tmdb.org/t/p/w200/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
         "title": "Club Kid",
         "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had....",
         "source_link": "https://www.themoviedb.org/movie/1585239"
       },
       {
+        "rank": 9,
+        "image": "https://image.tmdb.org/t/p/w200/gZr9x7N980CwcOrTYyY90Y8vokf.jpg",
+        "title": "Revenge",
+        "description": "When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance....",
+        "source_link": "https://www.themoviedb.org/movie/1620334"
+      },
+      {
         "rank": 10,
-        "image": "https://image.tmdb.org/t/p/w200/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-        "title": "The Cat in the Hat",
-        "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundari...",
-        "source_link": "https://www.themoviedb.org/movie/1117898"
+        "image": "https://image.tmdb.org/t/p/w200/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+        "title": "I Play Rocky",
+        "description": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sel...",
+        "source_link": "https://www.themoviedb.org/movie/1286656"
       }
     ]
   }
