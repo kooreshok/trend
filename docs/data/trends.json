@@ -1,69 +1,76 @@
 {
-  "last_updated": "December 28, 2026, 20:34 UTC",
+  "last_updated": "December 29, 2026, 03:26 UTC",
   "categories": {
     "tech_news": [
       {
         "rank": 1,
+        "image": "https://assets-prd.ignimgs.com/2026/11/27/gta-6-jason-and-lucia-1795799950723.jpg?width=1280&format=jpg&auto=webp&quality=80",
+        "title": "'This Is Not a Game' \u2014 American College of Emergency Physicians Calls on Rockstar to Remove Violent Hospital Missions From GTA 6 in Public Letter - IGN",
+        "description": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\"",
+        "source_link": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar"
+      },
+      {
+        "rank": 2,
+        "image": "https://media.eventhubs.com/images/2026/12/27_tekken8t.webp",
+        "title": "Is Tekken 8 the last Tekken? The FGC is worried after Naoya Yasuda interview - EventHubs",
+        "description": "A recent interview with Producer Naoya Yasuda has the FGC wondering what the future will look like for the beloved Tekken series.But they're also wondering if devs are putting their energy into Soul Calibur instead. At least I ...",
+        "source_link": "https://www.eventhubs.com/news/2026/dec/27/tekken-8-last-naoya-yasuda/"
+      },
+      {
+        "rank": 3,
+        "image": "https://kotaku.com/app/uploads/2025/05/acc59a69c9d5818b6c6b98f265a22492-1200x675.jpg",
+        "title": "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: \u2018I Took One Picture, One Time\u2019 - Kotaku",
+        "description": "Grand Theft Auto VI's lengthy development fortified a wall of secrecy, which extends well into the selfies taken by its star performers",
+        "source_link": "https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949"
+      },
+      {
+        "rank": 4,
+        "image": "https://images.macrumors.com/t/1KYHoSL0Zrr97mP8pkwouUTC7og=/2240x/article-new/2026/12/gmail.png",
+        "title": "Gmail to Lose Two Features in January - MacRumors",
+        "description": "In January 2027, Google will discontinue two features that allow Gmail users to receive and organize messages from other email providers.   The first...",
+        "source_link": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/"
+      },
+      {
+        "rank": 5,
+        "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2149461717.jpg?resize=1200,900",
+        "title": "Tired of doomscrolling? Try these apps instead - TechCrunch",
+        "description": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that\u2019s engaging and productive.",
+        "source_link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"
+      },
+      {
+        "rank": 6,
+        "image": "https://images.macrumors.com/t/tmrvvR28gvbRXum6SxmipMJWjrw=/2500x/article-new/2026/12/iPhone-20-Pro-Nearly-Edge-to-Edge-Feature.jpg",
+        "title": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries - MacRumors",
+        "description": "Apple's iPhone 20 Pro and iPhone 20 Pro Max models will be slightly wider than their predecessors and feature larger batteries, according to the...",
+        "source_link": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/"
+      },
+      {
+        "rank": 7,
+        "image": "https://images.macrumors.com/t/xKX076spZoYA8d5_d8cQ5oo6wyQ=/1600x/article-new/2026/12/Apple-Japanese-New-Year-campaign-Daruma-AirTag-Case-family.jpg",
+        "title": "Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes' - MacRumors",
+        "description": "Apple will begin selling limited-edition AirTag cases in Japan on January 2, with each \"blind box\" containing one of six designs at random.  ...",
+        "source_link": "https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes/"
+      },
+      {
+        "rank": 8,
+        "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/20044781/The_Last_of_Us_Part_2_collectibles_guide_header.png?w=1600&h=900&fit=crop",
+        "title": "11 Best Single-Player Games Released Since 2020, Ranked - Polygon.com",
+        "description": "From The Last of Us Part 2 to Clair Obscur, here are the 11 best single-player games of the 2020s, ranked all the way to the very best",
+        "source_link": "https://www.polygon.com/best-single-player-games-2020s/"
+      },
+      {
+        "rank": 9,
+        "image": "https://s1.cdn.autoevolution.com/images/news/car-dealer-lists-an-iconic-pontiac-with-only-7900-original-miles-one-owner-car-280457_1.jpg",
+        "title": "Car Dealer Lists an Iconic Pontiac With Only 7,900 Original Miles, One-Owner Car - autoevolution",
+        "description": "This 1979 Pontiac Trans Am is a true collectible that has always been stored in a climate-controlled facility; it\u2019s entirely original with one exception",
+        "source_link": "https://www.autoevolution.com/news/car-dealer-lists-an-iconic-pontiac-with-only-7900-original-miles-one-owner-car-280457.html"
+      },
+      {
+        "rank": 10,
         "image": "https://nintendoeverything.com/wp-content/uploads/PM-Studios-no-Switch-2-game-key-cards.jpg",
         "title": "This Nintendo Switch 2 third-party publisher is convincing companies to avoid game-key cards - Nintendo Everything",
         "description": "There\u2019s one third-party publisher out there that\u2019s leading the charge when it comes to full Nintendo Switch 2 physical releases and avoiding game-key cards: PM Studios. PM Studios has been supporting the console since launch with fully boxed versions of games\u2026",
         "source_link": "https://nintendoeverything.com/this-nintendo-switch-2-third-party-publisher-is-convincing-companies-to-avoid-game-key-cards/"
-      },
-      {
-        "rank": 2,
-        "image": "https://cdn.videocardz.com/1/2026/12/SWITCH-STEAM.webp",
-        "title": "Nintendo Switch 2 gets unofficial Steam client capable of running Windows games locally - VideoCardz.com",
-        "description": "Steamgrator can browse the Steam library, download games and synchronize cloud saves. A separate Wine port is required to launch Windows games.",
-        "source_link": "https://videocardz.com/newz/nintendo-switch-2-gets-unofficial-steam-client-capable-of-running-windows-games-locally"
-      },
-      {
-        "rank": 3,
-        "image": "https://cdn.videocardz.com/1/2026/12/1080TI-DOOM-DARK-AGES.webp",
-        "title": "GeForce GTX 1080 Ti runs DOOM: The Dark Ages at 64 FPS despite not meeting minimum requirements - VideoCardz.com",
-        "description": "DoomPascal uses a Vulkan proxy and shader translation to bypass the game's hardware checks. The developer used GPT Astra 6.3 to build the mod.",
-        "source_link": "https://videocardz.com/newz/geforce-gtx-1080-ti-runs-doom-the-dark-ages-at-64-fps-despite-not-meeting-minimum-requirements"
-      },
-      {
-        "rank": 4,
-        "image": "https://images.timeextension.com/9f654e93002c4/1280x720.jpg",
-        "title": "Dolphin Emulator Under Fire from Fans After New Update Features AI Agent Use - Time Extension",
-        "description": "Update 2612's Claude tweak upsets players",
-        "source_link": "https://www.timeextension.com/news/2026/12/dolphin-emulator-under-fire-from-fans-after-new-update-features-ai-agent-use"
-      },
-      {
-        "rank": 5,
-        "image": "https://www.sonyalpharumors.com/wp-content/uploads/2026/12/youtube-WQs1asnwg50.jpg",
-        "title": "Every New Sony Camera Coming in 2027 (A7S IV, A7C III, A9 IV?) - SonyAlphaRumors",
-        "description": "2027 is going to be a big year for Sony. These are my predictions for every Sony camera and lens coming next year, plus the one that could steal the show.",
-        "source_link": "https://www.sonyalpharumors.com/every-new-sony-camera-coming-in-2027-a7s-iv-a7c-iii-a9-iv/"
-      },
-      {
-        "rank": 6,
-        "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Ever-Fables-Ann_12-27-26.jpg",
-        "title": "Dark fairy-tale adventure game Ever Fables announced for PS5, Xbox Series, Switch 2, and PC - Gematsu",
-        "description": "NorthStar Games, an independent studio based in Ho Chi Minh City, Vietnam, has announced dark fairy-tale adventure game Ever Fables. It will be available for PlayStation 5, Xbox Series, Switch 2, a\u2026",
-        "source_link": "https://www.gematsu.com/2026/12/dark-fairy-tale-adventure-game-ever-fables-announced-for-ps5-xbox-series-switch-2-and-pc"
-      },
-      {
-        "rank": 7,
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6%2C23.344192225089%2C68.799993896484%2C54.03161795955&w=1200",
-        "title": "The latest Yoto Mini is my kid\u2019s favorite (and only) gadget - The Verge",
-        "description": "The 2026 Yoto Mini is the company\u2019s most durable, feature-packed music player to date. It uses the same cards as previous models, only with better audio quality.",
-        "source_link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
-      },
-      {
-        "rank": 8,
-        "image": "https://www.jalopnik.com/img/gallery/8-cheaper-alternatives-to-the-bmw-m4-that-are-also-quicker/l-intro-1797357181.jpg",
-        "title": "8 Cheaper Alternatives To The BMW M4 That Are Also Quicker - Jalopnik",
-        "description": "Cheaper and quicker alternatives to the BMW M4 include the BMW M2, Dodge Charger Scat Pack Coupe, Ford Mustang Dark Horse, and Audi RS 3.",
-        "source_link": "https://www.jalopnik.com/2352770/cheaper-alternatives-to-bmw-m4-that-are-quicker/"
-      },
-      {
-        "rank": 9,
-        "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/12/Longines-Hydroconquest-16x9-Lead-1.webp",
-        "title": "Longines\u2019 Gorgeous Dive Watch Offers the Best Value in the Luxury Market - Gear Patrol",
-        "description": "Longines completely redesigned the HydroConquest, making it the best value dive watch in the luxury market.",
-        "source_link": "https://www.gearpatrol.com/watches/longines-hydroconquest-gear-of-the-year-2026/"
       }
     ],
     "trending_movies": [
@@ -71,22 +78,22 @@
         "rank": 1,
         "image": "https://image.tmdb.org/t/p/w200/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
         "title": "The Hunger Games: Sunrise on the Reaping",
-        "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th H...",
+        "description": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebelli...",
         "source_link": "https://www.themoviedb.org/movie/1300968"
       },
       {
         "rank": 2,
-        "image": "https://image.tmdb.org/t/p/w200/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
-        "title": "Avengers: Doomsday",
-        "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encounte...",
-        "source_link": "https://www.themoviedb.org/movie/1003596"
-      },
-      {
-        "rank": 3,
         "image": "https://image.tmdb.org/t/p/w200/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
         "title": "Digger",
         "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everythin...",
         "source_link": "https://www.themoviedb.org/movie/1248832"
+      },
+      {
+        "rank": 3,
+        "image": "https://image.tmdb.org/t/p/w200/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+        "title": "Avengers: Doomsday",
+        "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encounte...",
+        "source_link": "https://www.themoviedb.org/movie/1003596"
       },
       {
         "rank": 4,
@@ -111,31 +118,31 @@
       },
       {
         "rank": 7,
-        "image": "https://image.tmdb.org/t/p/w200/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-        "title": "The Odyssey",
-        "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to c...",
-        "source_link": "https://www.themoviedb.org/movie/1368337"
-      },
-      {
-        "rank": 8,
         "image": "https://image.tmdb.org/t/p/w200/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
         "title": "Spider-Man: Brand New Day",
         "description": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a ch...",
         "source_link": "https://www.themoviedb.org/movie/969681"
       },
       {
-        "rank": 9,
-        "image": "https://image.tmdb.org/t/p/w200/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-        "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows...",
-        "source_link": "https://www.themoviedb.org/movie/1457866"
+        "rank": 8,
+        "image": "https://image.tmdb.org/t/p/w200/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+        "title": "The Odyssey",
+        "description": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to c...",
+        "source_link": "https://www.themoviedb.org/movie/1368337"
       },
       {
-        "rank": 10,
+        "rank": 9,
         "image": "https://image.tmdb.org/t/p/w200/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
         "title": "Werwulf",
         "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with eac...",
         "source_link": "https://www.themoviedb.org/movie/1421903"
+      },
+      {
+        "rank": 10,
+        "image": "https://image.tmdb.org/t/p/w200/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+        "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+        "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows...",
+        "source_link": "https://www.themoviedb.org/movie/1457866"
       }
     ]
   }
