@@ -1,82 +1,75 @@
 {
-  "last_updated": "December 31, 2026, 19:26 UTC",
+  "last_updated": "January 01, 2027, 01:08 UTC",
   "categories": {
     "tech_news": [
       {
         "rank": 1,
+        "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-pqc814oto-1798670071944.jpg?quality=75&strip=all&1798652083&w=1200",
+        "title": "Big tech co-founder who is \u2018treated like a messiah\u2019 poised to be hit with lurid sex allegations - New York Post",
+        "description": "Silicon Valley is being rocked by rumors of a new sex scandal threatening to engulf a co-founder at one of the biggest companies in tech. The exec in the cross hairs is said to be a fixture on the \u2026",
+        "source_link": "https://nypost.com/2026/12/30/tech/big-tech-co-founder-treated-like-a-messiah-poised-to-be-hit-with-lurid-sex-allegations/"
+      },
+      {
+        "rank": 2,
+        "image": "https://kotaku.com/app/uploads/2026/12/free-online-mode-1200x675.jpg",
+        "title": "January 2027 Free PS Plus Monthly Games Include Ghost Of Yotei Multiplayer - Kotaku",
+        "description": "Ghost of Yotei Legends now has a standalone version through PS Plus for people who don't own the base game.",
+        "source_link": "https://kotaku.com/ps-plus-free-monthly-games-for-january-2027-include-a-standalone-version-of-ghost-of-yoteis-excellent-multiplayer-mode-2001014938"
+      },
+      {
+        "rank": 3,
+        "image": "https://i0.wp.com/strategyandwargaming.com/wp-content/uploads/2026/12/The-20-Best-And-Most-Antecipated-Strategy-Games-For-2027.jpg?fit=1200%2C675&ssl=1",
+        "title": "The 20 Best And Most Antecipated Strategy Games For 2027 - Strategy and Wargaming",
+        "description": "After an amazing 2026 filled with new classics like Star Wars Zero Company, Dawn of War IV, and MENACE, we're at an exciting turning point: it's time to look at the strategy games coming in 2027. In this list, you'll find the best real-time strategy (RTS), tu\u2026",
+        "source_link": "https://strategyandwargaming.com/2026/12/30/the-20-best-and-most-antecipated-strategy-games-for-2027/"
+      },
+      {
+        "rank": 4,
+        "image": "https://kotaku.com/app/uploads/2026/12/Dead-games-2026-YEAR-final.jpg",
+        "title": "19 Of The Biggest Games That Were Pronounced Dead Or Disappeared Forever In 2026 - Kotaku",
+        "description": "From Anthem to Power Rangers, releases big and small bit the dust this year",
+        "source_link": "https://kotaku.com/19-of-the-biggest-games-that-were-pronounced-dead-or-disappeared-forever-in-2026-2001014821"
+      },
+      {
+        "rank": 5,
+        "image": "https://s.yimg.com/lo/mysterio/api/80059e27ee19663618f5d58163fbd02672f99c200a6d9c5b8a7eefea540c6ea6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_comeback_288%2F406ea14e0792f2705806db9d64e4796e.png",
+        "title": "\u2018You\u2019re the third most hated person in America\u2019: Despite public backlash, Joe Rogan guest thinks Rogan and Elon Musk \u2018saved free spech\u2019 - Yahoo",
+        "description": "Podcaster and UFC commentator Joe Rogan has had high praise for Tesla founder Elon Musk. Just earlier this month, he referred to the world\u2019s richest man as \u201c...",
+        "source_link": "https://thecomeback.com/culture/gordon-ryan-thinks-rogan-and-elon-musk-saved-free-spech.html"
+      },
+      {
+        "rank": 6,
+        "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newcomp_9c80c2.jpg?quality=75&strip=all&w=1200",
+        "title": "Highly celebrated California restaurant reveals closing date after 2-year run - New York Post",
+        "description": "\u201cWe are truly heartbroken to say that our last service will be New Year\u2019s Eve,\u201d the restaurant announced in a Dec. 3 instagram post.",
+        "source_link": "https://nypost.com/2026/12/30/business/bay-area-favorite-sirene-in-oakland-to-close-new-years-eve/"
+      },
+      {
+        "rank": 7,
+        "image": "https://kotaku.com/app/uploads/2026/12/Twitch-banner-with-TotalBiscuit-LUL-emote-1200x675.jpg",
+        "title": "TotalBiscuit\u2019s Widow Condems Twitch's 'Ghoulish' New Lootbox-Style Emotes Based On Her Deceased Husband's Likeness [Update] - Kotaku",
+        "description": "The new versions of TotalBiscuit's LUL emote remodel the deceased content creator as an anime catgirl and a rolling egg",
+        "source_link": "https://kotaku.com/totalbiscuits-widow-condems-twitchs-ghoulish-new-lootbox-style-emotes-based-on-her-deceased-husbands-likeness-2001014840"
+      },
+      {
+        "rank": 8,
         "image": "https://fdn.gsmarena.com/imgroot/news/26/12/galaxy-s28-ultra-200mp-telephoto-rumor/-952x498w6/gsmarena_00.jpg",
         "title": "The Galaxy S28 Ultra may finally offer an upgraded telephoto camera - GSMArena.com news - GSMArena.com",
         "description": "Samsung is said to offer a 50MP 5x zoom camera on the S27 Ultra. Recent leaks suggest the upcoming Galaxy S27 Ultra could drop its 3x telephoto while...",
         "source_link": "https://www.gsmarena.com/the_galaxy_s28_ultra_may_finally_offer_an_upgraded_telephoto_camera-news-76115.php"
       },
       {
-        "rank": 2,
+        "rank": 9,
         "image": "https://gizmodo.com/app/uploads/2026/08/Google-Pixel-11-Pro-NYC-1200x675.jpg",
         "title": "Google Kills AI Camera Coach Pixel Feature - Gizmodo",
         "description": "The AI-assisted Pixel Camera Coach feature \"saw limited use,\" so now it's heading to the Google Graveyard.",
         "source_link": "https://gizmodo.com/pixel-camera-coach-feature-2000858846"
-      },
-      {
-        "rank": 3,
-        "image": "https://gizmodo.com/app/uploads/2026/12/Pink-Ranger-Hacker-Martha-Root-40C3-1200x675.jpg",
-        "title": "Pink Ranger Hacker Seizes Site Selling Hidden-Camera Videos - Gizmodo",
-        "description": "Hacktivist Martha Root announced at 40C3 that she had seized a hidden-camera site, wiped 4.6 TB of videos, and notified police.",
-        "source_link": "https://gizmodo.com/pink-ranger-hacker-strikes-again-seizing-site-that-sold-secretly-filmed-videos-of-women-2000858911"
-      },
-      {
-        "rank": 4,
-        "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/apple-wallet-app-ios-26.jpg?quality=82&strip=all&resize=1200,628",
-        "title": "Apple Wallet\u2019s Digital ID feature now more useful in these US states - 9to5Mac",
-        "description": "Apple Wallet introduced a new Digital ID feature in iOS 26 that recently got a lot more useful in the biggest US states. Here's how.",
-        "source_link": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states/"
-      },
-      {
-        "rank": 5,
-        "image": "https://kotaku.com/app/uploads/2026/12/ace-combat-1-1200x675.jpg",
-        "title": "Games Of The Year 2026, According To Kotaku Readers - Kotaku",
-        "description": "Thank you for introducing me to 868-BACK and Endacopia, everyone!",
-        "source_link": "https://kotaku.com/games-of-the-year-2026-according-to-kotaku-readers-2001014842"
-      },
-      {
-        "rank": 6,
-        "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153322575.jpg?quality=75&strip=all&w=1200",
-        "title": "Busy Philipps reveals the bizarre symptoms that led to brain tumor diagnosis: 'I became hyperfocused on men in power' - Page Six",
-        "description": "The 47-year-old actress was diagnosed with a rare malignant brain tumor in February after a lesion was found on her Prenuvo full-body MRI scan.",
-        "source_link": "https://pagesix.com/2026/12/30/celebrity-news/busy-philipps-reveals-the-bizarre-symptoms-that-led-to-brain-tumor-diagnosis-i-became-hyperfocused-on-men-in-power/"
-      },
-      {
-        "rank": 7,
-        "image": "https://www.gamespot.com/wp-content/uploads/2026/12/PS-Plus-January.jpg",
-        "title": "PlayStation Plus Free Games For January 2027 Revealed - GameSpot",
-        "description": "Kick off a new year on PS Plus with these free games.",
-        "source_link": "https://www.gamespot.com/articles/playstation-plus-essential-free-games-for-january-2027/"
-      },
-      {
-        "rank": 8,
-        "image": null,
-        "title": "A 300 Days-Later \u2018Marathon\u2019 Review: The Purely PvE Symbiosis Experience - Forbes",
-        "description": null,
-        "source_link": "https://www.forbes.com/sites/paultassi/2026/12/30/a-300-days-later-marathon-review-the-purely-pve-symbiosis-experience/"
-      },
-      {
-        "rank": 9,
-        "image": "https://assetsio.gnwcdn.com/PS5_on-blue-background.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
-        "title": "Sony can now use PlayStation players' personal data to train AI. Here's what you can do about it - Eurogamer.net",
-        "description": "Sony's updated PlayStation privacy policy lets it use your personal data to develop and train AI, with no dedicated opt-out. Here's what it means for you.",
-        "source_link": "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data"
-      },
-      {
-        "rank": 10,
-        "image": "https://i0.wp.com/strategyandwargaming.com/wp-content/uploads/2026/12/The-20-Best-And-Most-Antecipated-Strategy-Games-For-2027.jpg?fit=1200%2C675&ssl=1",
-        "title": "The 20 Best And Most Antecipated Strategy Games For 2027 - Strategy and Wargaming",
-        "description": "After an amazing 2026 filled with new classics like Star Wars Zero Company, Dawn of War IV, and MENACE, we're at an exciting turning point: it's time to look at the strategy games coming in 2027. In this list, you'll find the best real-time strategy (RTS), tu\u2026",
-        "source_link": "https://strategyandwargaming.com/2026/12/30/the-20-best-and-most-antecipated-strategy-games-for-2027/5/"
       }
     ],
     "trending_movies": [
       {
         "rank": 1,
-        "image": "https://image.tmdb.org/t/p/w200/hMotqODyfCeyKCgZSrjAskZ10zt.jpg",
+        "image": "https://image.tmdb.org/t/p/w200/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
         "title": "Avengers: Doomsday",
         "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encounte...",
         "source_link": "https://www.themoviedb.org/movie/1003596"
@@ -118,10 +111,10 @@
       },
       {
         "rank": 7,
-        "image": "https://image.tmdb.org/t/p/w200/3WtMvpa21veH78hTvXATpuyA2N.jpg",
-        "title": "Focker In-Law",
-        "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's ...",
-        "source_link": "https://www.themoviedb.org/movie/1400336"
+        "image": "https://image.tmdb.org/t/p/w200/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+        "title": "Ebenezer",
+        "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Prese...",
+        "source_link": "https://www.themoviedb.org/movie/1567605"
       },
       {
         "rank": 8,
@@ -132,10 +125,10 @@
       },
       {
         "rank": 9,
-        "image": "https://image.tmdb.org/t/p/w200/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-        "title": "Ebenezer",
-        "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Prese...",
-        "source_link": "https://www.themoviedb.org/movie/1567605"
+        "image": "https://image.tmdb.org/t/p/w200/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
+        "title": "Wildwood",
+        "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark...",
+        "source_link": "https://www.themoviedb.org/movie/791523"
       },
       {
         "rank": 10,
