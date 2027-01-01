@@ -1,69 +1,62 @@
 {
-  "last_updated": "January 01, 2027, 01:08 UTC",
+  "last_updated": "January 01, 2027, 09:13 UTC",
   "categories": {
     "tech_news": [
       {
         "rank": 1,
+        "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuD3MVJO-cMq-uV8_djw_oiQ4tDCUYyXvPVYKi4ovuF9o2pd9rEcrk3qE8bhkb3qOoHKo1YUQTlkZ4MvlXenyMecfi2H-gJopGk6kX489lYLy3AhXKjHRi0J0HT2rNk3fQEPV2aM-zpAC2y356VeKaRjciFBtqastqs6qpe-XZ6QydO2sHfu7vxwVxxXGu/s1600/halo-tickets.jpg",
+        "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure - The Hacker News",
+        "description": "Numa created HaloPSA tickets without logging in weeks before Halo2Shell went public, but Lupovis found no evidence the operator knew of the flaw.",
+        "source_link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+      },
+      {
+        "rank": 2,
+        "image": "https://www.techpowerup.com/img/DpAlqriEdWw59FCo.jpg",
+        "title": "New Mod Turns the PlayStation Portal Into an Android Handheld - TechPowerUp",
+        "description": "Andy Nguyen may have walked away from the PS5 scene in September this year, but he clearly isn't done with Sony's hardware. The developer, who goes by TheFloW, has now released Q-HEN, which is an open-source tool that puts a full version of Android 15 on the \u2026",
+        "source_link": "https://www.techpowerup.com/356280/new-mod-turns-the-playstation-portal-into-an-android-handheld"
+      },
+      {
+        "rank": 3,
         "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-pqc814oto-1798670071944.jpg?quality=75&strip=all&1798652083&w=1200",
         "title": "Big tech co-founder who is \u2018treated like a messiah\u2019 poised to be hit with lurid sex allegations - New York Post",
         "description": "Silicon Valley is being rocked by rumors of a new sex scandal threatening to engulf a co-founder at one of the biggest companies in tech. The exec in the cross hairs is said to be a fixture on the \u2026",
         "source_link": "https://nypost.com/2026/12/30/tech/big-tech-co-founder-treated-like-a-messiah-poised-to-be-hit-with-lurid-sex-allegations/"
       },
       {
-        "rank": 2,
-        "image": "https://kotaku.com/app/uploads/2026/12/free-online-mode-1200x675.jpg",
-        "title": "January 2027 Free PS Plus Monthly Games Include Ghost Of Yotei Multiplayer - Kotaku",
-        "description": "Ghost of Yotei Legends now has a standalone version through PS Plus for people who don't own the base game.",
-        "source_link": "https://kotaku.com/ps-plus-free-monthly-games-for-january-2027-include-a-standalone-version-of-ghost-of-yoteis-excellent-multiplayer-mode-2001014938"
-      },
-      {
-        "rank": 3,
-        "image": "https://i0.wp.com/strategyandwargaming.com/wp-content/uploads/2026/12/The-20-Best-And-Most-Antecipated-Strategy-Games-For-2027.jpg?fit=1200%2C675&ssl=1",
-        "title": "The 20 Best And Most Antecipated Strategy Games For 2027 - Strategy and Wargaming",
-        "description": "After an amazing 2026 filled with new classics like Star Wars Zero Company, Dawn of War IV, and MENACE, we're at an exciting turning point: it's time to look at the strategy games coming in 2027. In this list, you'll find the best real-time strategy (RTS), tu\u2026",
-        "source_link": "https://strategyandwargaming.com/2026/12/30/the-20-best-and-most-antecipated-strategy-games-for-2027/"
-      },
-      {
         "rank": 4,
-        "image": "https://kotaku.com/app/uploads/2026/12/Dead-games-2026-YEAR-final.jpg",
-        "title": "19 Of The Biggest Games That Were Pronounced Dead Or Disappeared Forever In 2026 - Kotaku",
-        "description": "From Anthem to Power Rangers, releases big and small bit the dust this year",
-        "source_link": "https://kotaku.com/19-of-the-biggest-games-that-were-pronounced-dead-or-disappeared-forever-in-2026-2001014821"
+        "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/gmail-1.jpg?quality=82&strip=all&resize=1200,628",
+        "title": "Gmail for Android gets big M3 Expressive settings redesign - 9to5Google",
+        "description": "A quality-of-life update to Gmail for Android redesigns settings with Material 3 Expressive for a more streamlined experience.",
+        "source_link": "http://9to5google.com/2026/12/30/gmail-settings-redesign-android/"
       },
       {
         "rank": 5,
-        "image": "https://s.yimg.com/lo/mysterio/api/80059e27ee19663618f5d58163fbd02672f99c200a6d9c5b8a7eefea540c6ea6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_comeback_288%2F406ea14e0792f2705806db9d64e4796e.png",
-        "title": "\u2018You\u2019re the third most hated person in America\u2019: Despite public backlash, Joe Rogan guest thinks Rogan and Elon Musk \u2018saved free spech\u2019 - Yahoo",
-        "description": "Podcaster and UFC commentator Joe Rogan has had high praise for Tesla founder Elon Musk. Just earlier this month, he referred to the world\u2019s richest man as \u201c...",
-        "source_link": "https://thecomeback.com/culture/gordon-ryan-thinks-rogan-and-elon-musk-saved-free-spech.html"
+        "image": "https://gizmodo.com/app/uploads/2026/02/Samsung-Galaxy-Buds-4-Pro-review-6-1200x675.jpg",
+        "title": "Samsung\u2019s Galaxy Buds Pro Can Now Moonlight as Hearing Aids - Gizmodo",
+        "description": "Samsung's hearing aid features are FDA-cleared and compatible with the Galaxy Buds 3 Pro and Galaxy Buds 4 Pro.",
+        "source_link": "https://gizmodo.com/samsung-galaxy-buds-pro-hearing-aids-2000858919"
       },
       {
         "rank": 6,
+        "image": "https://i0.wp.com/strategyandwargaming.com/wp-content/uploads/2026/12/The-20-Best-And-Most-Anticipated-Strategy-Games-For-2027.jpg?fit=1200%2C675&ssl=1",
+        "title": "The 20 Best And Most Antecipated Strategy Games For 2027 - Strategy and Wargaming",
+        "description": "After an amazing 2026 filled with new classics like Star Wars Zero Company, Dawn of War IV, and MENACE, we're at an exciting turning point: it's time to look at the strategy games coming in 2027. In this list, you'll find the best real-time strategy (RTS), tu\u2026",
+        "source_link": "https://strategyandwargaming.com/2026/12/30/the-20-best-and-most-antecipated-strategy-games-for-2027/2/"
+      },
+      {
+        "rank": 7,
+        "image": "https://images.macrumors.com/t/9GFvUXQ9rkhhDHPM7rM5kLFRB30=/2500x/article-new/2026/12/What-to-Expect-From-Apple-in-2027-Feature.jpg",
+        "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More - MacRumors",
+        "description": "Apple released a long list of new products in 2026, and it's looking like we could see even more new devices in 2027. Next year marks the 20th...",
+        "source_link": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/"
+      },
+      {
+        "rank": 8,
         "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newcomp_9c80c2.jpg?quality=75&strip=all&w=1200",
         "title": "Highly celebrated California restaurant reveals closing date after 2-year run - New York Post",
         "description": "\u201cWe are truly heartbroken to say that our last service will be New Year\u2019s Eve,\u201d the restaurant announced in a Dec. 3 instagram post.",
         "source_link": "https://nypost.com/2026/12/30/business/bay-area-favorite-sirene-in-oakland-to-close-new-years-eve/"
-      },
-      {
-        "rank": 7,
-        "image": "https://kotaku.com/app/uploads/2026/12/Twitch-banner-with-TotalBiscuit-LUL-emote-1200x675.jpg",
-        "title": "TotalBiscuit\u2019s Widow Condems Twitch's 'Ghoulish' New Lootbox-Style Emotes Based On Her Deceased Husband's Likeness [Update] - Kotaku",
-        "description": "The new versions of TotalBiscuit's LUL emote remodel the deceased content creator as an anime catgirl and a rolling egg",
-        "source_link": "https://kotaku.com/totalbiscuits-widow-condems-twitchs-ghoulish-new-lootbox-style-emotes-based-on-her-deceased-husbands-likeness-2001014840"
-      },
-      {
-        "rank": 8,
-        "image": "https://fdn.gsmarena.com/imgroot/news/26/12/galaxy-s28-ultra-200mp-telephoto-rumor/-952x498w6/gsmarena_00.jpg",
-        "title": "The Galaxy S28 Ultra may finally offer an upgraded telephoto camera - GSMArena.com news - GSMArena.com",
-        "description": "Samsung is said to offer a 50MP 5x zoom camera on the S27 Ultra. Recent leaks suggest the upcoming Galaxy S27 Ultra could drop its 3x telephoto while...",
-        "source_link": "https://www.gsmarena.com/the_galaxy_s28_ultra_may_finally_offer_an_upgraded_telephoto_camera-news-76115.php"
-      },
-      {
-        "rank": 9,
-        "image": "https://gizmodo.com/app/uploads/2026/08/Google-Pixel-11-Pro-NYC-1200x675.jpg",
-        "title": "Google Kills AI Camera Coach Pixel Feature - Gizmodo",
-        "description": "The AI-assisted Pixel Camera Coach feature \"saw limited use,\" so now it's heading to the Google Graveyard.",
-        "source_link": "https://gizmodo.com/pixel-camera-coach-feature-2000858846"
       }
     ],
     "trending_movies": [
@@ -83,17 +76,17 @@
       },
       {
         "rank": 3,
-        "image": "https://image.tmdb.org/t/p/w200/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "description": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebelli...",
-        "source_link": "https://www.themoviedb.org/movie/1300968"
-      },
-      {
-        "rank": 4,
         "image": "https://image.tmdb.org/t/p/w200/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
         "title": "Digger",
         "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everythin...",
         "source_link": "https://www.themoviedb.org/movie/1248832"
+      },
+      {
+        "rank": 4,
+        "image": "https://image.tmdb.org/t/p/w200/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "description": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebelli...",
+        "source_link": "https://www.themoviedb.org/movie/1300968"
       },
       {
         "rank": 5,
@@ -111,17 +104,17 @@
       },
       {
         "rank": 7,
-        "image": "https://image.tmdb.org/t/p/w200/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
-        "title": "Ebenezer",
-        "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Prese...",
-        "source_link": "https://www.themoviedb.org/movie/1567605"
-      },
-      {
-        "rank": 8,
         "image": "https://image.tmdb.org/t/p/w200/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
         "title": "Werwulf",
         "description": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with eac...",
         "source_link": "https://www.themoviedb.org/movie/1421903"
+      },
+      {
+        "rank": 8,
+        "image": "https://image.tmdb.org/t/p/w200/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+        "title": "Obsession",
+        "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon...",
+        "source_link": "https://www.themoviedb.org/movie/1339713"
       },
       {
         "rank": 9,
@@ -132,10 +125,10 @@
       },
       {
         "rank": 10,
-        "image": "https://image.tmdb.org/t/p/w200/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
-        "title": "Obsession",
-        "description": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon...",
-        "source_link": "https://www.themoviedb.org/movie/1339713"
+        "image": "https://image.tmdb.org/t/p/w200/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
+        "title": "Ebenezer",
+        "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Prese...",
+        "source_link": "https://www.themoviedb.org/movie/1567605"
       }
     ]
   }
